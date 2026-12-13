@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vlad &amp; Anna — La nostra storia</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Demo di un sito regalo per coppie: la storia di Vlad & Anna, ballo dopo ballo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#2b0d1b; --wine:#5a1730; --wine2:#7b2242; --rose:#d98aa0; --blush:#f6e3e6;
+  --cream:#fbf4ee; --paper:#fffaf5; --gold:#c9a15b; --gold2:#e6c98a; --muted:#8a6a72;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;font-size:19px;line-height:1.55;overflow-x:hidden}
+.wrap{max-width:560px;margin:0 auto;position:relative}
+.label{font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:.32em;text-transform:uppercase;font-weight:500}
+h2.sec{font-family:'Great Vibes',cursive;font-weight:400;font-size:56px;line-height:1;margin:.15em 0 .35em;color:var(--wine)}
+section{padding:56px 26px;position:relative;text-align:center}
+.divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:6px auto 22px;color:var(--gold)}
+.divider span{height:1px;width:60px;background:linear-gradient(90deg,transparent,var(--gold))}
+.divider span:last-child{background:linear-gradient(90deg,var(--gold),transparent)}
+
+/* HERO */
+.hero{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px 24px 60px;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(230,201,138,.22),transparent 55%),
+    radial-gradient(ellipse at 10% 90%,rgba(217,138,160,.28),transparent 50%),
+    linear-gradient(170deg,#3a0f22 0%,#5a1730 45%,#7c2646 100%);
+  color:#fbeee6;overflow:hidden;position:relative}
+.hero .frame{position:absolute;inset:14px;border:1px solid rgba(230,201,138,.45);border-radius:180px 180px 14px 14px;pointer-events:none}
+.hero .frame:after{content:"";position:absolute;inset:6px;border:1px solid rgba(230,201,138,.2);border-radius:174px 174px 10px 10px}
+.hero .small{color:var(--gold2);position:relative}
+.hero .couple{width:230px;height:250px;margin:18px auto 4px;position:relative}
+.hero h1{font-family:'Great Vibes',cursive;font-weight:400;font-size:92px;line-height:.95;margin:6px 0 10px;position:relative;
+  background:linear-gradient(180deg,#fff6e6,#f0d49a 60%,#d9b06a);-webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 2px 6px rgba(0,0,0,.25))}
+.hero .tag{font-style:italic;font-size:25px;margin:0;color:#f7dfe2;position:relative}
+.hero .date{margin-top:26px;color:rgba(251,238,230,.75);position:relative}
+.petal{position:absolute;width:12px;height:16px;border-radius:80% 0 80% 0;background:rgba(240,180,195,.55);pointer-events:none}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);color:var(--gold2)}
+
+/* COUNTER */
+.counter{background:var(--paper)}
+.counter .big{display:flex;align-items:baseline;justify-content:center;gap:10px}
+.counter .num{font-family:'Playfair Display',Georgia,serif;font-size:74px;font-weight:600;color:var(--wine);line-height:1;font-variant-numeric:tabular-nums}
+.counter .unit{font-style:italic;font-size:26px;color:var(--wine2)}
+.counter .title{font-size:24px;font-style:italic;margin:0 0 6px}
+.units{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px auto 0;max-width:380px}
+.units div{border:1px solid rgba(201,161,91,.55);border-radius:14px;padding:12px 4px;background:#fff}
+.units b{display:block;font-size:30px;color:var(--wine);font-weight:600;font-variant-numeric:tabular-nums}
+.units small{font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.note{display:inline-block;margin-top:20px;font-family:'Montserrat',sans-serif;font-size:11px;color:var(--muted);border:1px dashed #d8bfa6;border-radius:999px;padding:5px 12px}
+
+/* TIMELINE */
+.story{background:linear-gradient(180deg,#f6e3e6,#fbf4ee)}
+.tl{position:relative;margin:10px 0 0;padding:0;list-style:none;text-align:left}
+.tl:before{content:"";position:absolute;left:50%;top:0;bottom:0;width:1px;background:linear-gradient(var(--gold),var(--rose),var(--gold));transform:translateX(-.5px)}
+.tl li{position:relative;width:50%;padding:0 26px 34px 0;text-align:right}
+.tl li:nth-child(even){margin-left:50%;padding:0 0 34px 26px;text-align:left}
+.tl li:after{content:"";position:absolute;top:8px;right:-7px;width:13px;height:13px;border-radius:50%;background:var(--paper);border:2px solid var(--wine2);box-shadow:0 0 0 4px rgba(217,138,160,.3)}
+.tl li:nth-child(even):after{right:auto;left:-7px}
+.tl .yr{font-family:'Montserrat',sans-serif;font-size:11px;letter-spacing:.2em;color:var(--gold);font-weight:600}
+.tl h3{margin:2px 0 4px;font-size:23px;font-weight:600;color:var(--wine);line-height:1.15}
+.tl p{margin:0;font-size:17px;color:#5b3a44;line-height:1.4}
+
+/* GALLERY */
+.gallery{background:var(--ink);color:#fbeee6}
+.gallery h2.sec{color:var(--gold2)}
+.gallery p.lead{font-style:italic;color:#e8cdd3;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.grid figure{margin:0;padding:7px 7px 10px;background:#fffaf5;border-radius:4px;box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.grid figure:nth-child(odd){transform:rotate(-2deg)}
+.grid figure:nth-child(even){transform:rotate(2deg)}
+.grid figure:nth-child(3),.grid figure:nth-child(6){grid-column:span 2}
+.grid svg{display:block;width:100%;height:auto;border-radius:2px}
+.grid figcaption{font-family:'Caveat','Great Vibes',cursive;font-size:22px;color:#5a1730;margin-top:6px;line-height:1.1}
+
+/* SONG */
+.song{background:var(--paper)}
+.song p.lead{font-style:italic;margin:0 0 22px;color:#5b3a44}
+.player{display:flex;align-items:center;gap:16px;text-align:left;margin:0 auto;max-width:400px;padding:16px;border-radius:22px;
+  background:linear-gradient(135deg,#3a0f22,#6b1d3a);color:#fbeee6;text-decoration:none;box-shadow:0 14px 30px rgba(90,23,48,.35)}
+.vinyl{flex:none;width:86px;height:86px;border-radius:50%;position:relative;
+  background:repeating-radial-gradient(circle,#111 0 3px,#1d1d1d 3px 5px)}
+.vinyl:after{content:"♥";position:absolute;inset:26px;border-radius:50%;background:linear-gradient(135deg,var(--gold2),var(--rose));display:flex;align-items:center;justify-content:center;color:#5a1730;font-size:16px}
+.player .meta{flex:1;min-width:0}
+.player .t{font-size:22px;font-weight:600;line-height:1.1}
+.player .a{font-style:italic;color:#e8cdd3;font-size:17px}
+.play{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold2);display:flex;align-items:center;justify-content:center}
+.play i{display:block;width:0;height:0;border-left:15px solid #3a0f22;border-top:9px solid transparent;border-bottom:9px solid transparent;margin-left:4px}
+.bars{display:flex;gap:3px;align-items:flex-end;height:16px;margin-top:8px}
+.bars span{width:3px;background:var(--rose);border-radius:2px}
+.bars span:nth-child(1){height:6px}.bars span:nth-child(2){height:13px}.bars span:nth-child(3){height:9px}.bars span:nth-child(4){height:16px}.bars span:nth-child(5){height:7px}.bars span:nth-child(6){height:11px}
+
+/* LETTER */
+.letter{background:linear-gradient(180deg,#fbf4ee,#f3d9dd)}
+.letter p.lead{font-style:italic;margin:0 0 26px;color:#5b3a44}
+.envelope{position:relative;width:280px;height:180px;margin:10px auto 0;border:0;padding:0;background:transparent;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.env-back{position:absolute;inset:0;background:#e8c9a4;border-radius:6px;box-shadow:0 16px 30px rgba(90,23,48,.25)}
+.env-letter{position:absolute;left:14px;right:14px;top:12px;height:150px;background:#fffdf8;border-radius:4px;transition:transform .7s cubic-bezier(.2,.8,.2,1);z-index:1;
+  background-image:repeating-linear-gradient(#fffdf8 0 17px,#f1e3d6 17px 18px);border:1px solid #ead9c6}
+.env-front{position:absolute;inset:0;z-index:2;border-radius:6px;overflow:hidden;pointer-events:none}
+.env-front:before,.env-front:after{content:"";position:absolute;inset:0}
+.env-front:before{background:#f1d8ba;clip-path:polygon(0 0,50% 55%,0 100%)}
+.env-front:after{background:#ecd0ae;clip-path:polygon(100% 0,50% 55%,100% 100%)}
+.env-bottom{position:absolute;inset:0;z-index:3;background:#f6e0c6;clip-path:polygon(0 100%,50% 48%,100% 100%);border-radius:6px;pointer-events:none}
+.env-flap{position:absolute;inset:0;z-index:4;background:#f9e6cf;clip-path:polygon(0 0,100% 0,50% 62%);transform-origin:top center;transition:transform .6s ease;pointer-events:none;border-radius:6px}
+.seal{position:absolute;left:50%;top:56%;transform:translate(-50%,-50%);z-index:5;width:54px;height:54px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,#b3324f,#7a1530 70%);color:#f4d9a8;display:flex;align-items:center;justify-content:center;font-size:24px;
+  box-shadow:0 4px 10px rgba(0,0,0,.3),inset 0 0 0 3px rgba(244,217,168,.35);transition:opacity .4s,transform .4s;pointer-events:none}
+.envelope.open .env-flap{transform:rotateX(180deg);z-index:0}
+.envelope.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.4)}
+.tap{margin-top:18px;color:var(--wine2)}
+.paper{max-height:0;overflow:hidden;transition:max-height .8s ease,opacity .6s ease,margin .6s;opacity:0;margin-top:0}
+.paper.show{max-height:900px;opacity:1;margin-top:34px}
+.paper .sheet{position:relative;text-align:left;background:#fffdf8;padding:34px 26px 28px;border-radius:3px;box-shadow:0 12px 30px rgba(90,23,48,.18);
+  background-image:repeating-linear-gradient(rgba(255,253,248,0) 0 31px,rgba(217,180,160,.35) 31px 32px);transform:rotate(-.6deg)}
+.paper .sheet:before{content:"";position:absolute;inset:8px;border:1px solid rgba(201,161,91,.5);pointer-events:none}
+.paper h3{font-family:'Great Vibes',cursive;font-weight:400;font-size:42px;margin:0 0 8px;color:var(--wine)}
+.paper p{margin:0 0 10px;font-family:'Caveat',cursive;font-size:24px;line-height:1.35;color:#4a2431}
+.paper .sign{text-align:right;font-family:'Great Vibes',cursive;font-size:36px;color:var(--wine2);margin-top:6px}
+
+/* FOOTER */
+footer{background:var(--ink);color:#e8cdd3;text-align:center;padding:30px 20px 36px;font-family:'Montserrat',sans-serif;font-size:12px;letter-spacing:.04em}
+footer a{display:inline-block;margin-top:10px;padding:10px 18px;border-radius:999px;background:#25D366;color:#073b1e;text-decoration:none;font-weight:600}
+.demo-badge{position:fixed;top:12px;right:12px;z-index:20;font-family:'Montserrat',sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;
+  background:rgba(255,250,245,.92);color:var(--wine);padding:5px 10px;border-radius:999px;border:1px solid var(--gold)}
+@media (min-width:700px){body{font-size:20px}}
+</style>
+</head>
+<body>
+<div class="demo-badge">Demo</div>
+<div class="wrap">
+
+<header class="hero">
+  <div class="frame"></div>
+  <i class="petal" style="top:12%;left:14%;transform:rotate(30deg)"></i>
+  <i class="petal" style="top:22%;right:12%;transform:rotate(-40deg);width:9px;height:13px"></i>
+  <i class="petal" style="bottom:18%;left:10%;transform:rotate(120deg)"></i>
+  <i class="petal" style="bottom:26%;right:16%;transform:rotate(200deg);width:10px;height:14px"></i>
+  <div class="small label">Per sempre insieme</div>
+  <svg class="couple" viewBox="0 0 240 260" aria-hidden="true">
+    <defs>
+      <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3d9a0"/><stop offset="1" stop-color="#c9a15b"/></linearGradient>
+      <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    </defs>
+    <circle cx="120" cy="130" r="120" fill="url(#halo)"/>
+    <circle cx="120" cy="130" r="104" fill="none" stroke="#e6c98a" stroke-opacity=".35" stroke-width="1"/>
+    <g fill="url(#g1)">
+      <!-- man -->
+      <circle cx="92" cy="62" r="12"/>
+      <path d="M86 76 q-8 4 -10 16 l-6 40 q0 6 6 6 l4 -30 l2 30 l-4 62 q-1 8 6 8 q6 0 6 -8 l6 -48 l6 48 q0 8 6 8 q7 0 6 -8 l-6 -62 l3 -34 q8 8 18 4 l20 -12 q4 -2 2 -6 q-2 -3 -6 -1 l-20 9 q-6 -22 -12 -26 q-6 -3 -17 4z"/>
+      <!-- woman -->
+      <circle cx="146" cy="70" r="11"/>
+      <path d="M156 66 q8 2 6 14 q-2 6 -8 6" fill="none" stroke="url(#g1)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M140 83 q-8 4 -8 14 l-4 22 q-2 6 3 7 l5 -18 l1 14 q-14 40 -26 70 q-2 5 4 7 q30 8 62 0 q6 -2 4 -7 q-12 -30 -26 -70 l1 -14 l4 16 q5 -1 3 -7 l-5 -20 q-1 -10 -8 -14 q-5 -3 -10 0z"/>
+      <path d="M130 96 q-14 -6 -22 -18" stroke="url(#g1)" stroke-width="5" stroke-linecap="round" fill="none"/>
+      <path d="M160 96 q12 -8 16 -22" stroke="url(#g1)" stroke-width="5" stroke-linecap="round" fill="none"/>
+    </g>
+    <g fill="#f4c3cf">
+      <path d="M120 30c-3-8-14-7-14 1c0 6 8 11 14 15c6-4 14-9 14-15c0-8-11-9-14-1z"/>
+    </g>
+  </svg>
+  <h1>Vlad &amp; Anna</h1>
+  <p class="tag">La nostra storia, ballo dopo ballo</p>
+  <div class="date label">Dal 14 · 02 · 2015</div>
+  <div class="scroll-hint label">↓</div>
+</header>
+
+<section class="counter" id="insieme">
+  <div class="label" style="color:var(--gold)">Il nostro tempo</div>
+  <h2 class="sec">Insieme da</h2>
+  <div class="big"><span class="num" id="days">—</span><span class="unit">giorni</span></div>
+  <div class="units">
+    <div><b id="years">—</b><small>anni</small></div>
+    <div><b id="hours">—</b><small>ore</small></div>
+    <div><b id="secs">—</b><small>secondi</small></div>
+  </div>
+  <p style="margin:20px 0 0;font-style:italic;color:#5b3a44">…e ogni giorno è un nuovo passo di danza.</p>
+  <span class="note">Data d'esempio · sito demo</span>
+</section>
+
+<section class="story" id="storia">
+  <div class="label" style="color:var(--gold)">I nostri passi</div>
+  <h2 class="sec">La nostra storia</h2>
+  <div class="divider"><span></span>♥<span></span></div>
+  <ol class="tl">
+    <li><div class="yr">2015</div><h3>Il primo incontro</h3><p>In una sala da ballo, durante un corso serale. Un passo sbagliato, un sorriso, e non ci siamo più lasciati.</p></li>
+    <li><div class="yr">2016</div><h3>Il primo ballo insieme</h3><p>La nostra prima gara: mani che tremano, musica che parte, e la certezza di essere una squadra.</p></li>
+    <li><div class="yr">2018</div><h3>Il viaggio</h3><p>Un weekend al mare, un tramonto e una promessa sussurrata sulla sabbia.</p></li>
+    <li><div class="yr">2019</div><h3>Il matrimonio</h3><p>Il valzer più bello della nostra vita, davanti a chi ci vuole bene.</p></li>
+    <li><div class="yr">2021</div><h3>La nostra scuola di ballo</h3><p>Un sogno diventato realtà: insegnare agli altri la gioia di ballare insieme.</p></li>
+    <li><div class="yr">Oggi</div><h3>E il ballo continua</h3><p>Ogni giorno, sulla stessa pista, con lo stesso sguardo del primo giorno.</p></li>
+  </ol>
+  <span class="note">Tappe d'esempio · storia inventata per la demo</span>
+</section>
+
+<section class="gallery" id="foto">
+  <div class="label" style="color:var(--rose)">I nostri momenti</div>
+  <h2 class="sec">Galleria</h2>
+  <p class="lead">Ricordi disegnati, ballo dopo ballo</p>
+  <div class="grid">
+    <figure>
+      <svg viewBox="0 0 200 240" role="img" aria-label="Illustrazione: primo corso di ballo"><rect width="200" height="240" fill="#f3dfe0"/><circle cx="150" cy="50" r="30" fill="#e6c98a" opacity=".6"/>
+        <g fill="#5a1730"><circle cx="78" cy="88" r="11"/><path d="M72 101q-7 3-8 14l-4 34h7l2-26 2 26-3 55h9l5-46 5 46h9l-4-55 2-26 3 26h7l-4-34q-1-11-8-14z"/>
+        <circle cx="124" cy="94" r="10"/><path d="M118 106q-6 3-6 12l-3 18h6l2-12 1 12q-11 34-20 56h54q-9-22-20-56l1-12 2 12h6l-3-18q0-9-6-12z"/></g>
+        <g fill="#c9a15b"><circle cx="40" cy="60" r="4"/><path d="M44 60v-24l14-4v22" stroke="#c9a15b" stroke-width="3" fill="none"/></g></svg>
+      <figcaption>il primo corso</figcaption>
+    </figure>
+    <figure>
+      <svg viewBox="0 0 200 240" role="img" aria-label="Illustrazione: prima gara"><rect width="200" height="240" fill="#2f1220"/>
+        <path d="M60 0 L30 240 H170 L140 0Z" fill="#f3d9a0" opacity=".18"/>
+        <g fill="#e6c98a"><circle cx="84" cy="92" r="11"/><path d="M78 105q-7 3-8 14l-3 30h6l3-24 1 24-3 52h9l5-44 5 44h9l-3-52 1-24 3 24h6l-3-30q-1-11-8-14z"/>
+        <circle cx="124" cy="70" r="10"/><path d="M118 82q-6 3-6 12l-2 16h5l2-10 1 10q-10 30-24 62h62q-12-34-24-62l1-10 2 10h5l-2-16q0-9-6-12z"/>
+        <path d="M110 88 L70 70" stroke="#e6c98a" stroke-width="5" stroke-linecap="round"/><path d="M132 84 L150 50" stroke="#e6c98a" stroke-width="5" stroke-linecap="round"/></g>
+        <path d="M60 214h80" stroke="#c9a15b" stroke-width="2"/></svg>
+      <figcaption>la prima gara</figcaption>
+    </figure>
+    <figure>
+      <svg viewBox="0 0 420 200" role="img" aria-label="Illustrazione: tramonto al mare"><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7c7b0"/><stop offset=".6" stop-color="#e58a9a"/><stop offset="1" stop-color="#9c3a5a"/></linearGradient></defs>
+        <rect width="420" height="200" fill="url(#sky)"/><circle cx="210" cy="112" r="40" fill="#fff1d6" opacity=".9"/>
+        <rect y="120" width="420" height="80" fill="#7b2242" opacity=".55"/>
+        <g stroke="#ffd9c2" stroke-width="2" opacity=".6"><path d="M180 135h60M170 148h80M185 162h50M160 178h100"/></g>
+        <ellipse cx="210" cy="126" rx="90" ry="6" fill="#3a0f22"/>
+        <g fill="#2b0d1b"><circle cx="196" cy="92" r="7"/><path d="M192 100q-5 2-5 9l-2 17h22l-2-17q0-7-5-9z"/>
+        <circle cx="226" cy="95" r="6.5"/><path d="M222 103q-4 2-4 8l-6 15h28l-6-15q0-6-4-8z"/></g></svg>
+      <figcaption>un tramonto solo nostro</figcaption>
+    </figure>
+    <figure>
+      <svg viewBox="0 0 200 240" role="img" aria-label="Illustrazione: matrimonio"><rect width="200" height="240" fill="#fbf1e6"/>
+        <path d="M40 230V110a60 60 0 0 1 120 0v120" fill="none" stroke="#c9a15b" stroke-width="3"/>
+        <g fill="#d98aa0"><circle cx="52" cy="80" r="7"/><circle cx="70" cy="60" r="7"/><circle cx="100" cy="50" r="8"/><circle cx="130" cy="60" r="7"/><circle cx="148" cy="80" r="7"/></g>
+        <g fill="#5a1730"><circle cx="84" cy="118" r="10"/><path d="M78 130q-6 3-7 12l-3 30h6l2-22 2 22-3 56h9l4-42 4 42h9l-3-56 2-22 2 22h6l-3-30q-1-9-7-12z"/>
+        <circle cx="118" cy="122" r="9"/><path d="M118 110q-12 6-10 26" stroke="#fff" stroke-width="3" fill="none"/>
+        <path d="M113 133q-5 3-5 11l-2 12q-10 34-18 66h60q-8-32-18-66l-2-12q0-8-5-11z" fill="#fffaf5" stroke="#c9a15b"/></g></svg>
+      <figcaption>il nostro sì</figcaption>
+    </figure>
+    <figure>
+      <svg viewBox="0 0 200 240" role="img" aria-label="Illustrazione: la scuola di ballo"><rect width="200" height="240" fill="#e9d8c8"/>
+        <rect x="20" y="20" width="160" height="150" rx="4" fill="#fbf4ee" stroke="#c9a15b" stroke-width="3"/>
+        <rect x="20" y="170" width="160" height="50" fill="#b98a5e"/>
+        <g fill="#7b2242" opacity=".85"><circle cx="70" cy="80" r="9"/><path d="M65 91q-6 3-6 11l-3 24h6l2-18 1 18-2 42h8l3-36 3 36h8l-2-42 1-18 2 18h6l-3-24q0-8-6-11z"/>
+        <circle cx="128" cy="84" r="8"/><path d="M124 94q-5 2-5 10l-2 12q-8 26-14 46h50q-6-20-14-46l-2-12q0-8-5-10z"/></g>
+        <path d="M70 96 L100 110 L128 98" stroke="#7b2242" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+      <figcaption>la nostra scuola</figcaption>
+    </figure>
+    <figure>
+      <svg viewBox="0 0 420 200" role="img" aria-label="Illustrazione: stelle e cuori"><rect width="420" height="200" fill="#3a0f22"/>
+        <g fill="#e6c98a"><circle cx="40" cy="40" r="2"/><circle cx="90" cy="150" r="2"/><circle cx="140" cy="30" r="1.5"/><circle cx="300" cy="40" r="2"/><circle cx="370" cy="120" r="2"/><circle cx="340" cy="170" r="1.5"/><circle cx="60" cy="100" r="1.5"/><circle cx="250" cy="170" r="2"/></g>
+        <path d="M210 150 C120 90 150 30 210 75 C270 30 300 90 210 150Z" fill="none" stroke="#f4c3cf" stroke-width="3"/>
+        <g fill="#e6c98a"><circle cx="195" cy="120" r="8"/><path d="M191 129q-5 2-5 8l-2 20h22l-2-20q0-6-5-8z"/>
+        <circle cx="226" cy="122" r="7"/><path d="M222 130q-4 2-4 7l-5 20h27l-5-20q0-5-4-7z"/></g></svg>
+      <figcaption>sotto le stelle</figcaption>
+    </figure>
+  </div>
+  <p style="font-family:'Montserrat',sans-serif;font-size:11px;color:#c9a4ad;margin:22px 0 0">Illustrazioni di esempio · nel tuo sito vanno le vostre foto</p>
+</section>
+
+<section class="song" id="canzone">
+  <div class="label" style="color:var(--gold)">♪ ♫ ♪</div>
+  <h2 class="sec">La nostra canzone</h2>
+  <p class="lead">Quella che suonava quando abbiamo ballato per la prima volta.</p>
+  <a class="player" href="https://www.youtube.com/watch?v=vGJTaP6anOU" target="_blank" rel="noopener">
+    <span class="vinyl"></span>
+    <span class="meta">
+      <span class="t" style="display:block">Can't Help Falling in Love</span>
+      <span class="a">Elvis Presley</span>
+      <span class="bars"><span></span><span></span><span></span><span></span><span></span><span></span></span>
+    </span>
+    <span class="play"><i></i></span>
+  </a>
+  <p style="font-family:'Montserrat',sans-serif;font-size:11px;color:var(--muted);margin:16px 0 0">Tocca ▶ per ascoltarla su YouTube · brano d'esempio</p>
+</section>
+
+<section class="letter" id="lettera">
+  <div class="label" style="color:var(--gold)">Solo per te</div>
+  <h2 class="sec">Lettera segreta</h2>
+  <p class="lead">C'è qualcosa che voglio dirti…</p>
+  <button class="envelope" id="env" type="button" aria-expanded="false" aria-controls="letterPaper" aria-label="Apri la lettera segreta">
+    <span class="env-back"></span>
+    <span class="env-letter"></span>
+    <span class="env-front"></span>
+    <span class="env-bottom"></span>
+    <span class="env-flap"></span>
+    <span class="seal">♥</span>
+  </button>
+  <div class="tap label" id="tapHint">Tocca la busta per aprirla</div>
+  <div class="paper" id="letterPaper">
+    <div class="sheet">
+      <h3>Amore mio,</h3>
+      <p>se potessi tornare a quella prima sera in sala da ballo, ti sceglierei di nuovo, senza pensarci un secondo.</p>
+      <p>Grazie per ogni passo fatto insieme, per le cadute da cui ci siamo rialzati ridendo e per la musica che porti nella mia vita.</p>
+      <p>Con te ho capito che la felicità non è arrivare da qualche parte, ma avere qualcuno con cui ballare lungo la strada.</p>
+      <p>Ti amo, oggi e in ogni ballo che verrà.</p>
+      <div class="sign">per sempre tuo, Vlad</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Demo — crea il tuo sito regalo · <a href="https://wa.me/393311535418?text=Ciao%20Vlad%2C%20vorrei%20un%20sito%20regalo%20come%20la%20demo" target="_blank" rel="noopener">WhatsApp</a>
+  <div style="margin-top:14px;opacity:.6">Sito dimostrativo: nomi, date ed eventi sono di esempio.</div>
+</footer>
+</div>
+
+<script>
+(function(){
+  var start = new Date(2015, 1, 14, 0, 0, 0);
+  var f = function(n){ return n.toLocaleString('it-IT'); };
+  function tick(){
+    var ms = Date.now() - start.getTime();
+    var days = Math.floor(ms / 86400000);
+    var years = new Date().getFullYear() - 2015;
+    var ann = new Date(new Date().getFullYear(), 1, 14);
+    if (new Date() < ann) years--;
+    document.getElementById('days').textContent = f(days);
+    document.getElementById('years').textContent = years;
+    document.getElementById('hours').textContent = f(Math.floor(ms / 3600000));
+    document.getElementById('secs').textContent = f(Math.floor(ms / 1000));
+  }
+  tick(); setInterval(tick, 1000);
+
+  var env = document.getElementById('env'), paper = document.getElementById('letterPaper'), hint = document.getElementById('tapHint');
+  env.addEventListener('click', function(){
+    var open = env.classList.toggle('open');
+    env.setAttribute('aria-expanded', open ? 'true' : 'false');
+    paper.classList.toggle('show', open);
+    hint.textContent = open ? 'Tocca di nuovo per richiudere' : 'Tocca la busta per aprirla';
+  });
+})();
+</script>
+</body>
+</html>
