@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pizzeria "A che ora?" — Cavallino-Treporti (VE)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--terra:#C84B31;--cream:#FFFDF7;--dark:#1E1D1B;--olive:#4E6142;--sand:#F3ECE0;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--cream);color:var(--dark);font-family:'Plus Jakarta Sans',sans-serif;line-height:1.6}
+.hero{display:grid;grid-template-columns:1.15fr 0.85fr;min-height:72vh;background:var(--dark);color:var(--cream)}
+.hero-left{padding:64px 7vw;display:flex;flex-direction:column;justify-content:center}
+.tag{display:inline-flex;align-items:center;gap:8px;color:#F2B880;font-weight:700;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:16px}
+h1{font-family:'Fraunces',serif;font-size:clamp(2.5rem,5vw,4.1rem);line-height:1.05;margin-bottom:18px}
+.hero p{color:#D9D4CB;font-size:1.05rem;max-width:480px;margin-bottom:28px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:0.95rem}
+.btn-wa{background:var(--terra);color:#fff}
+.btn-tel{border:1.5px solid #59554E;color:var(--cream)}
+.hero-right{background:var(--terra);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px;text-align:center}
+.clock-card{background:var(--cream);color:var(--dark);padding:34px 28px;border-radius:24px;max-width:310px;width:100%;box-shadow:0 20px 50px rgba(0,0,0,.22)}
+.clock-card h3{font-family:'Fraunces',serif;font-size:1.45rem;margin:12px 0 6px}
+.clock-card p{font-size:0.92rem;color:#555}
+.wrap{max-width:1040px;margin:0 auto;padding:64px 24px}
+.sec-title{font-family:'Fraunces',serif;font-size:2rem;margin-bottom:28px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.card{background:var(--sand);padding:28px;border-radius:18px}
+.card span{display:inline-block;background:var(--olive);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:99px;margin-bottom:12px;text-transform:uppercase}
+.card h3{font-family:'Fraunces',serif;font-size:1.35rem;margin-bottom:8px}
+.card p{font-size:0.93rem;color:#46423C}
+.banner{background:var(--olive);color:#fff;border-radius:22px;padding:36px 32px;margin-top:44px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px}
+.banner h2{font-family:'Fraunces',serif;font-size:1.7rem}
+.banner a{background:#fff;color:var(--dark);padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:700}
+footer{text-align:center;padding:28px 20px;font-size:0.83rem;color:#777;border-top:1px solid #E8E1D5}
+@media(max-width:820px){.hero{grid-template-columns:1fr}.hero-left{padding:44px 24px}}
+</style>
+</head>
+<body>
+<section class="hero">
+  <div class="hero-left">
+    <div class="tag">Cavallino-Treporti · Venezia</div>
+    <h1>Pizzeria<br>«A che ora?»</h1>
+    <p>Pizze preparate al momento con impasti curati e ingredienti selezionati. Prenota comodamente su WhatsApp o telefona in pizzeria.</p>
+    <div class="btn-row">
+      <a class="btn btn-wa" href="https://wa.me/393517127391?text=Buongiorno%2C%20vorrei%20prenotare%20delle%20pizze.">Ordina su WhatsApp</a>
+      <a class="btn btn-tel" href="tel:+39041658504">Chiama 041 658504</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="clock-card">
+      <svg width="68" height="68" viewBox="0 0 68 68" fill="none">
+        <circle cx="34" cy="34" r="30" stroke="#C84B31" stroke-width="3" fill="#FFFDF7"/>
+        <path d="M34 34L34 12A22 22 0 0 1 53 45Z" fill="#F2B880"/>
+        <line x1="34" y1="34" x2="34" y2="16" stroke="#1E1D1B" stroke-width="3" stroke-linecap="round"/>
+        <line x1="34" y1="34" x2="47" y2="39" stroke="#1E1D1B" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="34" cy="34" r="3.5" fill="#C84B31"/>
+      </svg>
+      <h3>Prenotazioni WhatsApp</h3>
+      <p>Scrivici su WhatsApp al <strong>+39 351 712 7391</strong> entro le ore <strong>18:00</strong> per fissare l'orario di ritiro, oppure chiama il fisso <strong>041 658504</strong>.</p>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <h2 class="sec-title">La nostra proposta</h2>
+  <div class="cards">
+    <div class="card"><span>Classiche</span><h3>Le grandi pizze della tradizione</h3><p>Margherita, Diavola, Capricciosa, Quattro Stagioni e Marinara con pomodoro italiano e mozzarella filante.</p></div>
+    <div class="card"><span>Speciali</span><h3>Abbinamenti di stagione</h3><p>Proposte della casa e pizze bianche con salumi selezionati, verdure grigliate e formaggi locali.</p></div>
+    <div class="card"><span>Asporto rapido</span><h3>Puntualità sul ritiro</h3><p>Scegli l'orario che preferisci prenotando in anticipo via WhatsApp per trovare le tue pizze pronte e calde.</p></div>
+  </div>
+  <div class="banner">
+    <div>
+      <h2>Vuoi prenotare per questa sera?</h2>
+      <p>Cavallino-Treporti (VE) · WhatsApp +39 351 712 7391 · Tel. 041 658504</p>
+    </div>
+    <a href="https://wa.me/393517127391">Scrivici su WhatsApp</a>
+  </div>
+</div>
+<footer>Demo gratuita creata per Pizzeria "A che ora?" · Cavallino-Treporti. Menu, foto e orari personalizzabili su richiesta.</footer>
+</body></html>
