@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Semplice Pizzeria — Piazza Matteotti 36, Caserta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --bg:#FAF6F0; --ink:#1E1D1A; --muted:#5C564C; --accent:#B83A2D; --card:#FFFFFF; --line:#E5DDD0; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'DM Sans',sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
+    .demo-bar { background:var(--ink); color:#FAF6F0; text-align:center; font-size:12px; letter-spacing:.08em; text-transform:uppercase; padding:8px 16px; }
+    header { max-width:1100px; margin:0 auto; padding:24px 24px 16px; display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid var(--line); }
+    .brand { font-family:'Fraunces',serif; font-size:24px; font-weight:700; letter-spacing:-.02em; }
+    .brand span { color:var(--accent); font-style:italic; font-weight:400; }
+    .btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:12px 22px; border-radius:999px; font-weight:600; font-size:14px; transition:transform .15s, opacity .15s; }
+    .btn:hover { opacity:.92; transform:translateY(-1px); }
+    .btn-outline { background:transparent; color:var(--ink); border:1.5px solid var(--ink); }
+    .hero { max-width:1100px; margin:0 auto; padding:64px 24px 56px; display:grid; grid-template-columns:1.2fr .8fr; gap:40px; align-items:center; }
+    .kicker { color:var(--accent); font-weight:700; font-size:13px; letter-spacing:.12em; text-transform:uppercase; margin-bottom:14px; }
+    h1 { font-family:'Fraunces',serif; font-size:clamp(38px,5.2vw,62px); line-height:1.05; letter-spacing:-.02em; margin-bottom:20px; }
+    .lead { font-size:18px; color:var(--muted); max-width:520px; margin-bottom:28px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; }
+    .stamp { background:var(--card); border:1px solid var(--line); border-radius:24px; padding:36px 28px; text-align:center; position:relative; }
+    .stamp::before { content:""; position:absolute; inset:10px; border:1px dashed var(--line); border-radius:16px; pointer-events:none; }
+    .stamp-title { font-family:'Fraunces',serif; font-size:28px; font-style:italic; color:var(--accent); margin-bottom:10px; }
+    .stamp p { color:var(--muted); font-size:15px; }
+    .section { max-width:1100px; margin:0 auto; padding:48px 24px; }
+    .section h2 { font-family:'Fraunces',serif; font-size:32px; margin-bottom:24px; }
+    .grid3 { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:26px; }
+    .card h3 { font-family:'Fraunces',serif; font-size:20px; margin-bottom:8px; color:var(--ink); }
+    .card p { color:var(--muted); font-size:15px; }
+    .info-box { background:var(--ink); color:#FAF6F0; border-radius:24px; padding:40px 32px; display:grid; grid-template-columns:1fr 1fr; gap:32px; align-items:center; }
+    .info-box h2 { color:#FAF6F0; margin-bottom:12px; }
+    .info-box p { color:#D6CEC2; margin-bottom:8px; }
+    footer { max-width:1100px; margin:0 auto; padding:32px 24px 48px; color:var(--muted); font-size:13px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; border-top:1px solid var(--line); }
+    @media (max-width:820px) { .hero, .grid3, .info-box { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+  <div class="demo-bar">Anteprima Demo Gratuita — Semplice Pizzeria, Caserta</div>
+  <header>
+    <div class="brand">Semplice <span>Pizzeria</span></div>
+    <a class="btn" href="https://wa.me/393292003862" target="_blank" rel="noopener">Prenota su WhatsApp</a>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="kicker">Piazza Matteotti 36 · Caserta</div>
+      <h1>Una pizza semplice non è una semplice pizza.</h1>
+      <p class="lead">Un mix di ingredienti semplici, messi come si deve. Lievitazione curata, cottura al forno e tradizione napoletana contemporanea nel cuore di Caserta.</p>
+      <div class="actions">
+        <a class="btn" href="https://wa.me/393292003862" target="_blank" rel="noopener">Prenota il tuo tavolo</a>
+        <a class="btn btn-outline" href="#contatti">Dove siamo</a>
+      </div>
+    </div>
+    <div class="stamp">
+      <div class="stamp-title">Caserta</div>
+      <p><strong>Piazza Giacomo Matteotti, 36</strong><br>81100 Caserta (CE)</p>
+      <p style="margin-top:14px;">Info e prenotazioni dirette su WhatsApp:<br><strong>+39 329 200 3862</strong></p>
+      <p style="margin-top:14px; font-size:13px;">Instagram: @semplicepizzeria</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>La nostra filosofia</h2>
+    <div class="grid3">
+      <div class="card">
+        <h3>Impasto e lievitazione</h3>
+        <p>Attenzione quotidiana alla lievitazione e alla cottura al forno per una pizza leggera e fragrante.</p>
+      </div>
+      <div class="card">
+        <h3>Ingredienti essenziali</h3>
+        <p>Materie prime selezionate, abbinamenti equilibrati e rispetto per la cucina napoletana.</p>
+      </div>
+      <div class="card">
+        <h3>Prenotazione rapida</h3>
+        <p>Scrivici direttamente su WhatsApp per riservare il tuo tavolo o richiedere informazioni sul menu del giorno.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contatti">
+    <div class="info-box">
+      <div>
+        <h2>Vieni a trovarci</h2>
+        <p><strong>Indirizzo:</strong> Piazza Giacomo Matteotti 36, 81100 Caserta (CE)</p>
+        <p><strong>WhatsApp &amp; Info:</strong> +39 329 200 3862</p>
+        <p><strong>Orari:</strong> da confermare su WhatsApp</p>
+        <p><strong>Instagram:</strong> @semplicepizzeria</p>
+      </div>
+      <div style="text-align:right;">
+        <a class="btn" href="https://wa.me/393292003862" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <span>Semplice Pizzeria — Caserta</span>
+    <span>Demo illustrativa · Dati e menu personalizzabili</span>
+  </footer>
+</body>
+</html>
