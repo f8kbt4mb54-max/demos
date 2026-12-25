@@ -23,7 +23,7 @@
   <link rel="preload" href="fonts/greatvibes.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="fonts/cormorant.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/couple.webp" as="image" type="image/webp">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=rsvp1">
 </head>
 <body>
   <div class="paper" aria-hidden="true"></div>
@@ -155,9 +155,19 @@
           <span>Mesaj</span>
           <textarea name="message" rows="3" placeholder="Un gând pentru miri"></textarea>
         </label>
-        <button class="btn" type="submit">Trimite confirmarea</button>
+        <label class="hp" aria-hidden="true">
+          <span>Website</span>
+          <input name="website" type="text" tabindex="-1" autocomplete="off">
+        </label>
+        <button class="btn" type="submit" id="rsvpSubmit">Trimite confirmarea</button>
         <p class="form-hint" id="formHint" hidden></p>
       </form>
+      <div class="rsvp-done" id="rsvpDone" hidden role="status" aria-live="polite">
+        <p class="done-mark" aria-hidden="true">✦</p>
+        <p class="done-title">Mulțumim!</p>
+        <p class="done-text">Confirmarea a fost trimisă.</p>
+        <a class="btn btn-ghost" id="rsvpWa" target="_blank" rel="noopener" hidden>Trimiteți și pe WhatsApp</a>
+      </div>
     </section>
 
     <footer class="footer reveal">
@@ -166,6 +176,6 @@
     </footer>
   </main>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=rsvp1"></script>
 </body>
 </html>

@@ -58,32 +58,76 @@
 
   const form = document.getElementById('rsvpForm');
   const hint = document.getElementById('formHint');
-  form.addEventListener('submit', (e) => {
+  const submitBtn = document.getElementById('rsvpSubmit');
+  const done = document.getElementById('rsvpDone');
+  const waLink = document.getElementById('rsvpWa');
+  const RSVP_ENDPOINT = 'https://nunta-alexandru-adelina-rsvp.asdgoatdance.workers.dev/rsvp';
+
+  function showHint(text) {
+    hint.hidden = false;
+    hint.textContent = text;
+  }
+
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const data = new FormData(form);
     const name = String(data.get('name') || '').trim();
     const guests = String(data.get('guests') || '').trim();
     const attend = String(data.get('attend') || 'da');
     const message = String(data.get('message') || '').trim();
+    const website = String(data.get('website') || '').trim();
     if (!name) {
-      hint.hidden = false;
-      hint.textContent = 'Vă rugăm să completați numele.';
+      showHint('Vă rugăm să completați numele.');
       form.querySelector('[name="name"]').focus();
       return;
     }
-    const lines = [
-      'Confirmare nuntă — Alexandru & Adelina',
-      'Nume: ' + name,
-      'Număr de invitați: ' + (guests || '1'),
-      'Participare: ' + (attend === 'da' ? 'Da' : 'Nu'),
-    ];
-    if (message) lines.push('Mesaj: ' + message);
-    const text = encodeURIComponent(lines.join('\n'));
-    const phone = String(RSVP_PHONE || '').replace(/\D/g, '');
-    const url = phone ? ('https://wa.me/' + phone + '?text=' + text) : ('https://wa.me/?text=' + text);
-    hint.hidden = false;
-    hint.textContent = 'Se deschide WhatsApp cu mesajul de confirmare.';
-    window.open(url, '_blank', 'noopener');
+    const guestsNum = parseInt(guests, 10);
+    if (!Number.isFinite(guestsNum) || guestsNum < 1 || guestsNum > 20) {
+      showHint('Vă rugăm să indicați numărul de invitați (între 1 și 20).');
+      form.querySelector('[name="guests"]').focus();
+      return;
+    }
+
+    submitBtn.disabled = true;
+    const originalLabel = submitBtn.textContent;
+    submitBtn.textContent = 'Se trimite…';
+    showHint('Se trimite confirmarea…');
+
+    try {
+      const res = await fetch(RSVP_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: name,
+          guests: guestsNum,
+          attending: attend === 'nu' ? 'nu' : 'da',
+          message: message,
+          website: website,
+        }),
+      });
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok || !out.ok) throw new Error('rsvp_failed');
+
+      form.hidden = true;
+      done.hidden = false;
+      const phone = String(RSVP_PHONE || '').replace(/\D/g, '');
+      if (phone) {
+        const lines = [
+          'Confirmare nuntă — Alexandru & Adelina',
+          'Nume: ' + name,
+          'Număr de invitați: ' + guestsNum,
+          'Participare: ' + (attend === 'da' ? 'Da' : 'Nu'),
+        ];
+        if (message) lines.push('Mesaj: ' + message);
+        waLink.href = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(lines.join('\n'));
+        waLink.hidden = false;
+      }
+      done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    } catch (err) {
+      submitBtn.disabled = false;
+      submitBtn.textContent = originalLabel;
+      showHint('Confirmarea nu a putut fi trimisă. Verificați conexiunea și încercați din nou.');
+    }
   });
 
   // Petale discrete
