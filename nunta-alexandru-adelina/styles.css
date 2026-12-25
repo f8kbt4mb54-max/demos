@@ -233,14 +233,19 @@ button, input, textarea { font: inherit; }
 .seal-mono span { font-size: 0.62em; padding: 0 1px; }
 .envelope.is-open .seal { opacity: 0; transform: translate(-50%, -50%) scale(0.72); }
 .env-hint {
-  margin: 26px 0 0;
+  position: relative;
+  z-index: 5;
+  margin: 28px 0 0;
+  padding: 14px 28px;
+  border-radius: 999px;
+  background: #1f3a7a;
+  color: #ffffff !important;
   font-family: Jost, sans-serif;
   font-weight: 600;
-  letter-spacing: 0.18em;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   font-size: 19px;
-  color: #1f3a7a;
-  text-shadow: 0 1px 0 rgba(255,255,255,.8);
+  box-shadow: 0 8px 22px rgba(31,58,122,.35), 0 0 0 3px rgba(184,154,98,.6);
   animation: hintPulse 2.2s ease-in-out infinite;
 }
 @keyframes hintPulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .75; transform: scale(1.05); } }
