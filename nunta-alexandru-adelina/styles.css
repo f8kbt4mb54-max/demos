@@ -233,14 +233,17 @@ button, input, textarea { font: inherit; }
 .seal-mono span { font-size: 0.62em; padding: 0 1px; }
 .envelope.is-open .seal { opacity: 0; transform: translate(-50%, -50%) scale(0.72); }
 .env-hint {
-  margin: 22px 0 0;
+  margin: 26px 0 0;
   font-family: Jost, sans-serif;
-  font-weight: 400;
-  letter-spacing: 0.28em;
+  font-weight: 600;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
-  font-size: 11px;
-  color: var(--gold-text);
+  font-size: 19px;
+  color: #1f3a7a;
+  text-shadow: 0 1px 0 rgba(255,255,255,.8);
+  animation: hintPulse 2.2s ease-in-out infinite;
 }
+@keyframes hintPulse { 0%,100% { opacity: 1; transform: scale(1); } 50% { opacity: .75; transform: scale(1.05); } }
 
 /* ---------- page ---------- */
 .invite { position: relative; z-index: 1; }
