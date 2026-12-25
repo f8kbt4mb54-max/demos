@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Alexandru &amp; Adelina — Invitație la nuntă</title>
+  <meta name="description" content="Cu bucurie vă invităm la nunta noastră. Alexandru &amp; Adelina, sâmbătă, 31 iulie 2027, ora 17:00, Restaurantul Orhideea, Lozova.">
+  <meta name="theme-color" content="#f4ede7">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ro_RO">
+  <meta property="og:title" content="Alexandru &amp; Adelina — Invitație la nuntă">
+  <meta property="og:description" content="Sâmbătă, 31 iulie 2027, ora 17:00 · Restaurantul Orhideea, Lozova">
+  <meta property="og:url" content="https://f8kbt4mb54-max.github.io/demos/nunta-alexandru-adelina/">
+  <meta property="og:image" content="https://f8kbt4mb54-max.github.io/demos/nunta-alexandru-adelina/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Invitație la nunta lui Alexandru și a Adelinei">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alexandru &amp; Adelina — Invitație la nuntă">
+  <meta name="twitter:description" content="Sâmbătă, 31 iulie 2027, ora 17:00 · Restaurantul Orhideea, Lozova">
+  <meta name="twitter:image" content="https://f8kbt4mb54-max.github.io/demos/nunta-alexandru-adelina/assets/og.jpg">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="preload" href="fonts/greatvibes.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="fonts/cormorant.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/couple.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="paper" aria-hidden="true"></div>
+  <canvas id="petals" aria-hidden="true"></canvas>
+
+  <div id="envelope" class="envelope" role="dialog" aria-modal="true" aria-label="Invitație de nuntă">
+    <img class="env-floral env-floral-l sway" src="assets/floral-left.webp" alt="">
+    <img class="env-floral env-floral-r sway-rev" src="assets/floral-right.webp" alt="">
+    <div class="env-stage">
+      <div class="env-body">
+      <div class="env-card" aria-hidden="true">
+        <p class="env-card-kicker">Cu bucurie vă invităm</p>
+        <p class="env-card-names">Alexandru <span>&amp;</span> Adelina</p>
+        <p class="env-card-date">31 iulie 2027</p>
+      </div>
+
+        <div class="env-flap"></div>
+        <div class="env-pocket"></div>
+        <button class="seal" id="openInvite" type="button" aria-label="Deschide invitația">
+          <span class="seal-ring"></span>
+          <span class="seal-mono">A<span>&amp;</span>A</span>
+        </button>
+      </div>
+      <p class="env-hint">Atingeți sigiliul</p>
+    </div>
+  </div>
+
+  <img class="desk-floral desk-floral-l sway" src="assets/floral-left.webp" alt="">
+  <img class="desk-floral desk-floral-r sway-rev" src="assets/floral-right.webp" alt="">
+  <main id="invite" class="invite" hidden>
+    <section class="hero" aria-label="Invitație">
+      <div class="stage">
+        <img class="fl fl-left sway" src="assets/floral-left.webp" alt="" width="250" height="1092">
+        <img class="fl fl-right sway-rev" src="assets/floral-right.webp" alt="" width="264" height="1100">
+
+        <p class="kicker">Cu bucurie vă invităm la nunta noastră</p>
+
+        <figure class="arch">
+          <img src="assets/couple.webp" alt="Alexandru și Adelina" width="826" height="842">
+          <svg class="arch-frame" viewBox="0 0 413 421" aria-hidden="true">
+            <path d="M2.2 206.5 V418.5 H410.8 V206.5 A204.3 204.3 0 0 0 2.2 206.5 Z" fill="none" stroke="#b89a62" stroke-width="1.6"/>
+            <path d="M7.2 206.5 V413.6 H405.8 V206.5 A199.3 199.3 0 0 0 7.2 206.5 Z" fill="none" stroke="#cbb484" stroke-width="0.6" opacity="0.85"/>
+          </svg>
+        </figure>
+
+        <h1 class="names">
+          <span class="name">Alexandru</span>
+          <span class="amp">&amp;</span>
+          <span class="name">Adelina</span>
+        </h1>
+        <p class="parents">împreună cu părinții noștri</p>
+        <div class="ornament" aria-hidden="true">
+          <span></span>
+          <svg viewBox="0 0 64 16" width="64" height="16"><path d="M2 8c8-7 14-7 22 0 8-7 14-7 22 0 6-5 10-5 16 0" fill="none" stroke="#c4a46a" stroke-width="0.8"/><circle cx="32" cy="8" r="1.3" fill="#c4a46a"/></svg>
+          <span></span>
+        </div>
+        <p class="date-line">Sâmbătă, 31 iulie 2027</p>
+        <p class="time-line">ora 17:00</p>
+        <p class="place-intro">Petrecerea va avea loc la</p>
+        <p class="place-name">Restaurantul Orhideea</p>
+        <p class="place-city">Lozova</p>
+        <p class="rsvp-note">Vă rugăm să confirmați prezența<br>până la 1 iulie 2027</p>
+      </div>
+      <a class="scroll-cue" href="#countdown" aria-label="Continuați">
+        <span></span>
+      </a>
+    </section>
+
+    <section id="countdown" class="block reveal">
+      <img class="corner corner-tl sway" src="assets/corner-lt.webp" alt="">
+      <img class="corner corner-br sway-rev" src="assets/corner-rb.webp" alt="">
+      <p class="eyebrow">Până la nuntă</p>
+      <h2 class="script">Alexandru <span>&amp;</span> Adelina</h2>
+      <div class="count" id="count" role="timer" aria-live="polite">
+        <div><strong id="d">—</strong><span>Zile</span></div>
+        <div><strong id="h">—</strong><span>Ore</span></div>
+        <div><strong id="m">—</strong><span>Minute</span></div>
+        <div><strong id="s">—</strong><span>Secunde</span></div>
+      </div>
+    </section>
+
+    <section class="block reveal" id="cand">
+      <p class="eyebrow">Data și ora</p>
+      <h2 class="script">Sâmbătă</h2>
+      <p class="big-date">31 iulie 2027</p>
+      <p class="big-time">ora 17:00</p>
+      <div class="actions">
+        <a class="btn" id="ics" href="nunta-alexandru-adelina.ics" download="nunta-alexandru-adelina.ics">Adaugă în calendar</a>
+        <a class="btn btn-ghost" id="gcal" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Nunta%20%E2%80%94%20Alexandru%20%26%20Adelina&amp;dates=20270731T140000Z/20270731T140000Z&amp;location=Restaurantul%20Orhideea%2C%20Lozova&amp;details=Cu%20bucurie%20v%C4%83%20invit%C4%83m%20la%20nunta%20noastr%C4%83">Google Calendar</a>
+      </div>
+    </section>
+
+    <section class="block reveal" id="loc">
+      <img class="corner corner-tr sway-rev" src="assets/corner-rt.webp" alt="">
+      <p class="eyebrow">Locația</p>
+      <h2 class="script">Petrecerea</h2>
+      <p class="place-intro">Petrecerea va avea loc la</p>
+      <p class="place-name">Restaurantul Orhideea</p>
+      <p class="place-city">Lozova</p>
+      <div class="map-wrap">
+        <iframe title="Harta: Restaurantul Orhideea, Lozova" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Restaurantul+Orhideea+Lozova&amp;output=embed"></iframe>
+      </div>
+      <a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurantul+Orhideea+Lozova">Deschide în Google Maps</a>
+    </section>
+
+    <section class="block reveal rsvp" id="rsvp">
+      <img class="corner corner-bl sway" src="assets/corner-lb.webp" alt="">
+      <p class="eyebrow">Confirmare</p>
+      <h2 class="script">Confirmați prezența</h2>
+      <p class="rsvp-note">Vă rugăm să confirmați prezența<br>până la 1 iulie 2027</p>
+
+      <form id="rsvpForm" class="form" novalidate>
+        <label>
+          <span>Numele</span>
+          <input name="name" type="text" autocomplete="name" required placeholder="Numele dumneavoastră">
+        </label>
+        <label>
+          <span>Număr de invitați</span>
+          <input name="guests" type="number" inputmode="numeric" min="1" max="20" value="1" required>
+        </label>
+        <fieldset>
+          <legend>Veți participa?</legend>
+          <div class="choices">
+            <label class="choice"><input type="radio" name="attend" value="da" checked> <span>Da, cu drag</span></label>
+            <label class="choice"><input type="radio" name="attend" value="nu"> <span>Nu pot ajunge</span></label>
+          </div>
+        </fieldset>
+        <label>
+          <span>Mesaj</span>
+          <textarea name="message" rows="3" placeholder="Un gând pentru miri"></textarea>
+        </label>
+        <button class="btn" type="submit">Trimite confirmarea</button>
+        <p class="form-hint" id="formHint" hidden></p>
+      </form>
+    </section>
+
+    <footer class="footer reveal">
+      <p class="script">Alexandru <span>&amp;</span> Adelina</p>
+      <p>31 iulie 2027 · Lozova</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

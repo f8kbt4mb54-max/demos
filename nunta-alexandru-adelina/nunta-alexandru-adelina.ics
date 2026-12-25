@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Alexandru si Adelina//Invitatie nunta//RO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nunta-alexandru-adelina-20270731@invite
+DTSTAMP:20261225T110000Z
+DTSTART:20270731T140000Z
+SUMMARY:Nunta — Alexandru & Adelina
+LOCATION:Restaurantul Orhideea\, Lozova
+DESCRIPTION:Cu bucurie vă invităm la nunta noastră.\nSâmbătă\, 31 iulie 2027\, ora 17:00\nRestaurantul Orhideea\, Lozova
+END:VEVENT
+END:VCALENDAR
