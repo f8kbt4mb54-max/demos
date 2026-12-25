@@ -23,7 +23,7 @@
   <link rel="preload" href="fonts/greatvibes.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="fonts/cormorant.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/couple.webp" as="image" type="image/webp">
-  <link rel="stylesheet" href="styles.css?v=pos6">
+  <link rel="stylesheet" href="styles.css?v=mus3">
 </head>
 <body>
   <div class="paper" aria-hidden="true"></div>
@@ -85,7 +85,7 @@
         <p class="place-intro">Petrecerea va avea loc la</p>
         <p class="place-name">Restaurantul Orhideea</p>
         <p class="place-city">Lozova</p>
-        <p class="rsvp-note">Vă rugăm să confirmați prezența<br>până la 1 iulie 2027</p>
+        <p class="rsvp-note closing">Vă așteptăm cu nerăbdare să ne fiți alături<br>în această zi specială pentru noi!</p>
       </div>
       <a class="scroll-cue" href="#countdown" aria-label="Continuați">
         <span></span>
@@ -181,6 +181,11 @@
     </footer>
   </main>
 
-  <script src="script.js?v=pos6"></script>
+  <audio id="bgMusic" src="assets/golden-hour-cello.m4a" preload="auto" loop playsinline></audio>
+  <button id="musicToggle" class="music-toggle" type="button" aria-label="Oprește muzica" aria-pressed="true" hidden>
+    <svg class="ico-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="18" r="2.2" fill="currentColor"/><circle cx="17" cy="16" r="2.2" fill="currentColor"/></svg>
+    <svg class="ico-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V6l10-2v12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="7" cy="18" r="2.2" fill="currentColor"/><circle cx="17" cy="16" r="2.2" fill="currentColor"/><path d="M4 4l16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+  </button>
+  <script src="script.js?v=mus3"></script>
 </body>
 </html>

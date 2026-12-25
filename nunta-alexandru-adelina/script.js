@@ -7,8 +7,96 @@
   const invite = document.getElementById('invite');
   const openBtn = document.getElementById('openInvite');
 
+  const music = document.getElementById('bgMusic');
+  const musicBtn = document.getElementById('musicToggle');
+  const MUSIC_VOL = 0.6;
+  let musicFade = 0;
+  let musicStarted = false;
+
+  function setMusicUi(playing) {
+    if (!musicBtn) return;
+    musicBtn.hidden = false;
+    musicBtn.classList.toggle('is-paused', !playing);
+    musicBtn.classList.toggle('is-playing', playing);
+    musicBtn.setAttribute('aria-pressed', playing ? 'true' : 'false');
+    musicBtn.setAttribute('aria-label', playing ? 'Oprește muzica' : 'Pornește muzica');
+  }
+
+  function fadeMusicTo(target, ms) {
+    if (!music) return;
+    window.clearInterval(musicFade);
+    const start = music.volume;
+    const t0 = performance.now();
+    musicFade = window.setInterval(() => {
+      const k = Math.min(1, (performance.now() - t0) / ms);
+      music.volume = start + (target - start) * k;
+      if (k >= 1) {
+        window.clearInterval(musicFade);
+        if (target === 0) music.pause();
+      }
+    }, 40);
+  }
+
+  function startMusic() {
+    if (!music || musicStarted) return;
+    musicStarted = true;
+    music.loop = true;
+    music.volume = 0;
+    setMusicUi(true);
+    const play = music.play();
+    if (play && play.then) {
+      play.then(() => {
+        setMusicUi(true);
+        fadeMusicTo(MUSIC_VOL, 1600);
+      }).catch(() => {
+        musicStarted = false;
+        setMusicUi(false);
+      });
+    } else {
+      setMusicUi(true);
+      fadeMusicTo(MUSIC_VOL, 1600);
+    }
+  }
+
+  function placeMusicBtn() {
+    if (!musicBtn || !window.visualViewport) return;
+    const vv = window.visualViewport;
+    const rightGap = Math.max(0, window.innerWidth - (vv.offsetLeft + vv.width));
+    const bottomGap = Math.max(0, window.innerHeight - (vv.offsetTop + vv.height));
+    musicBtn.style.right = (rightGap + 14) + 'px';
+    musicBtn.style.bottom = (bottomGap + 16) + 'px';
+  }
+  placeMusicBtn();
+  window.addEventListener('resize', placeMusicBtn);
+  window.addEventListener('scroll', placeMusicBtn, {passive:true});
+  if (window.visualViewport) {
+    window.visualViewport.addEventListener('resize', placeMusicBtn);
+    window.visualViewport.addEventListener('scroll', placeMusicBtn);
+  }
+
+  if (musicBtn) {
+    musicBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      if (!music) return;
+      if (music.paused) {
+        musicStarted = true;
+        const play = music.play();
+        const ok = () => { setMusicUi(true); fadeMusicTo(MUSIC_VOL, 700); };
+        if (play && play.then) play.then(ok).catch(() => setMusicUi(false));
+        else ok();
+      } else {
+        setMusicUi(false);
+        fadeMusicTo(0, 350);
+      }
+    });
+  }
+
   function openInvite() {
     if (envelope.classList.contains('is-open')) return;
+    startMusic();
+    placeMusicBtn();
+    window.setTimeout(placeMusicBtn, 300);
+    window.setTimeout(placeMusicBtn, 1600);
     envelope.classList.add('is-open');
     invite.hidden = false;
     window.setTimeout(() => envelope.classList.add('is-gone'), 1500);
