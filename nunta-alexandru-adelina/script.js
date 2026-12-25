@@ -118,7 +118,7 @@
       return;
     }
     if (!ANSWER_TEXT[attend]) {
-      showHint('Atingeți unul dintre răspunsuri: Da, Nu sau Încă nu știu.');
+      showHint('Atingeți unul dintre răspunsuri: Da sau Nu.');
       return;
     }
     const guestsNum = attend === 'da' ? persons : 1;
