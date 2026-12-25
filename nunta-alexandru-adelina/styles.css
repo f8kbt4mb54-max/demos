@@ -728,3 +728,13 @@ button, input, textarea { font: inherit; }
   .stage .place-city { top: 91.3%; }
   .stage .rsvp-note { top: 94.5%; }
 }
+
+/* desktop-hero-spacing */
+@media (min-width: 900px) {
+  .stage .date-line { top: 79.1%; }
+  .stage .time-line { top: 82.3%; }
+  .stage .place-intro { top: 85.6%; }
+  .stage .place-name { top: 88.2%; }
+  .stage .place-city { top: 90.9%; }
+  .stage .rsvp-note { top: 94.6%; }
+}
