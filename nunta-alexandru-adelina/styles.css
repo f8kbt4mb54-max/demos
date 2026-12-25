@@ -860,3 +860,4 @@ button, input, textarea { font: inherit; }
 .form.simple .btn-send:hover { background: linear-gradient(180deg, #bf9c5c, #a07f4b); }
 .form.simple .form-hint { font-size: 20px; line-height: 1.3; }
 .form[hidden], .rsvp-done[hidden] { display: none !important; }
+#rsvpWa[hidden] { display: none !important; }
