@@ -23,7 +23,7 @@
   <link rel="preload" href="fonts/greatvibes.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="fonts/cormorant.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="preload" href="assets/couple.webp" as="image" type="image/webp">
-  <link rel="stylesheet" href="styles.css?v=rsvp1">
+  <link rel="stylesheet" href="styles.css?v=rsvp2">
 </head>
 <body>
   <div class="paper" aria-hidden="true"></div>
@@ -135,31 +135,36 @@
       <h2 class="script">Confirmați prezența</h2>
       <p class="rsvp-note">Vă rugăm să confirmați prezența<br>până la 1 iulie 2027</p>
 
-      <form id="rsvpForm" class="form" novalidate>
-        <label>
-          <span>Numele</span>
-          <input name="name" type="text" autocomplete="name" required placeholder="Numele dumneavoastră">
+      <form id="rsvpForm" class="form simple" novalidate>
+        <label class="name-field">
+          <span>Numele și prenumele</span>
+          <input name="name" type="text" autocomplete="name" required placeholder="Scrieți numele aici">
         </label>
-        <label>
-          <span>Număr de invitați</span>
-          <input name="guests" type="number" inputmode="numeric" min="1" max="20" value="1" required>
-        </label>
-        <fieldset>
-          <legend>Veți participa?</legend>
-          <div class="choices">
-            <label class="choice"><input type="radio" name="attend" value="da" checked> <span>Da, cu drag</span></label>
-            <label class="choice"><input type="radio" name="attend" value="nu"> <span>Nu pot ajunge</span></label>
+
+        <p class="ask" id="attendAsk">Veți veni la nuntă?</p>
+        <div class="answers" role="group" aria-labelledby="attendAsk">
+          <button class="answer answer-yes" type="button" data-attend="da" aria-pressed="false">Da, vin cu drag</button>
+          <button class="answer answer-no" type="button" data-attend="nu" aria-pressed="false">Nu pot veni</button>
+          <button class="answer answer-maybe" type="button" data-attend="poate" aria-pressed="false">Încă nu știu</button>
+        </div>
+        <input type="hidden" name="attend" id="attendValue" value="">
+
+        <div class="persons" id="personsBox" hidden>
+          <p class="ask" id="personsAsk">Câte persoane veți fi?</p>
+          <div class="stepper" role="group" aria-labelledby="personsAsk">
+            <button class="step" type="button" id="minusPerson" aria-label="Mai puține persoane">−</button>
+            <output class="step-value" id="personsValue" aria-live="polite">1</output>
+            <button class="step" type="button" id="plusPerson" aria-label="Mai multe persoane">+</button>
           </div>
-        </fieldset>
-        <label>
-          <span>Mesaj</span>
-          <textarea name="message" rows="3" placeholder="Un gând pentru miri"></textarea>
-        </label>
+          <p class="persons-note" id="personsNote">persoană, împreună cu dumneavoastră</p>
+        </div>
+        <input type="hidden" name="guests" id="guestsValue" value="1">
+
         <label class="hp" aria-hidden="true">
           <span>Website</span>
           <input name="website" type="text" tabindex="-1" autocomplete="off">
         </label>
-        <button class="btn" type="submit" id="rsvpSubmit">Trimite confirmarea</button>
+        <button class="btn btn-send" type="submit" id="rsvpSubmit">Trimite</button>
         <p class="form-hint" id="formHint" hidden></p>
       </form>
       <div class="rsvp-done" id="rsvpDone" hidden role="status" aria-live="polite">
@@ -176,6 +181,6 @@
     </footer>
   </main>
 
-  <script src="script.js?v=rsvp1"></script>
+  <script src="script.js?v=rsvp2"></script>
 </body>
 </html>

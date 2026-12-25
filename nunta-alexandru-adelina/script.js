@@ -61,32 +61,67 @@
   const submitBtn = document.getElementById('rsvpSubmit');
   const done = document.getElementById('rsvpDone');
   const waLink = document.getElementById('rsvpWa');
+  const attendValue = document.getElementById('attendValue');
+  const personsBox = document.getElementById('personsBox');
+  const personsValue = document.getElementById('personsValue');
+  const personsNote = document.getElementById('personsNote');
+  const guestsValue = document.getElementById('guestsValue');
   const RSVP_ENDPOINT = 'https://nunta-alexandru-adelina-rsvp.asdgoatdance.workers.dev/rsvp';
+  let persons = 1;
 
   function showHint(text) {
     hint.hidden = false;
     hint.textContent = text;
   }
 
+  function renderPersons() {
+    personsValue.textContent = String(persons);
+    guestsValue.value = String(persons);
+    personsNote.textContent = persons === 1 ? 'persoană, doar dumneavoastră' : 'persoane, împreună cu dumneavoastră';
+    document.getElementById('minusPerson').disabled = persons <= 1;
+    document.getElementById('plusPerson').disabled = persons >= 20;
+  }
+
+  form.querySelectorAll('.answer').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      form.querySelectorAll('.answer').forEach((b) => {
+        const on = b === btn;
+        b.classList.toggle('is-selected', on);
+        b.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+      attendValue.value = btn.dataset.attend;
+      personsBox.hidden = btn.dataset.attend !== 'da';
+      hint.hidden = true;
+    });
+  });
+  document.getElementById('minusPerson').addEventListener('click', () => {
+    persons = Math.max(1, persons - 1);
+    renderPersons();
+  });
+  document.getElementById('plusPerson').addEventListener('click', () => {
+    persons = Math.min(20, persons + 1);
+    renderPersons();
+  });
+  renderPersons();
+
+  const ANSWER_TEXT = { da: 'Da, vin cu drag', nu: 'Nu pot veni', poate: 'Încă nu știu' };
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     const data = new FormData(form);
     const name = String(data.get('name') || '').trim();
-    const guests = String(data.get('guests') || '').trim();
-    const attend = String(data.get('attend') || 'da');
-    const message = String(data.get('message') || '').trim();
+    const attend = String(attendValue.value || '');
     const website = String(data.get('website') || '').trim();
-    if (!name) {
-      showHint('Vă rugăm să completați numele.');
+    if (name.length < 2) {
+      showHint('Vă rugăm să scrieți numele și prenumele.');
       form.querySelector('[name="name"]').focus();
       return;
     }
-    const guestsNum = parseInt(guests, 10);
-    if (!Number.isFinite(guestsNum) || guestsNum < 1 || guestsNum > 20) {
-      showHint('Vă rugăm să indicați numărul de invitați (între 1 și 20).');
-      form.querySelector('[name="guests"]').focus();
+    if (!ANSWER_TEXT[attend]) {
+      showHint('Atingeți unul dintre răspunsuri: Da, Nu sau Încă nu știu.');
       return;
     }
+    const guestsNum = attend === 'da' ? persons : 1;
 
     submitBtn.disabled = true;
     const originalLabel = submitBtn.textContent;
@@ -100,8 +135,7 @@
         body: JSON.stringify({
           name: name,
           guests: guestsNum,
-          attending: attend === 'nu' ? 'nu' : 'da',
-          message: message,
+          attending: attend,
           website: website,
         }),
       });
@@ -115,10 +149,9 @@
         const lines = [
           'Confirmare nuntă — Alexandru & Adelina',
           'Nume: ' + name,
-          'Număr de invitați: ' + guestsNum,
-          'Participare: ' + (attend === 'da' ? 'Da' : 'Nu'),
+          'Răspuns: ' + ANSWER_TEXT[attend],
         ];
-        if (message) lines.push('Mesaj: ' + message);
+        if (attend === 'da') lines.push('Număr de persoane: ' + guestsNum);
         waLink.href = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(lines.join('\n'));
         waLink.hidden = false;
       }
