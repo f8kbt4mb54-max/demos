@@ -90,7 +90,7 @@
         b.setAttribute('aria-pressed', on ? 'true' : 'false');
       });
       attendValue.value = btn.dataset.attend;
-      personsBox.hidden = btn.dataset.attend !== 'da';
+      personsBox.hidden = btn.dataset.attend === 'nu';
       hint.hidden = true;
     });
   });
@@ -104,7 +104,7 @@
   });
   renderPersons();
 
-  const ANSWER_TEXT = { da: 'Da, vin cu drag', nu: 'Nu pot veni', poate: 'Încă nu știu' };
+  const ANSWER_TEXT = { da: 'Da, vin cu drag', nu: 'Nu pot veni', poate: 'Posibil, anunțăm până pe 1 iulie' };
 
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -118,10 +118,10 @@
       return;
     }
     if (!ANSWER_TEXT[attend]) {
-      showHint('Atingeți unul dintre răspunsuri: Da sau Nu.');
+      showHint('Atingeți unul dintre răspunsuri.');
       return;
     }
-    const guestsNum = attend === 'da' ? persons : 1;
+    const guestsNum = attend !== 'nu' ? persons : 1;
 
     submitBtn.disabled = true;
     const originalLabel = submitBtn.textContent;
@@ -151,7 +151,7 @@
           'Nume: ' + name,
           'Răspuns: ' + ANSWER_TEXT[attend],
         ];
-        if (attend === 'da') lines.push('Număr de persoane: ' + guestsNum);
+        if (attend !== 'nu') lines.push('Număr de persoane: ' + guestsNum);
         waLink.href = 'https://wa.me/' + phone + '?text=' + encodeURIComponent(lines.join('\n'));
         waLink.hidden = false;
       }
