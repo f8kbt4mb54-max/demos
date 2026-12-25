@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Alexandru and Adelina//Wedding invitation//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:nunta-alexandru-adelina-20270731@invite
+DTSTAMP:20261225T110000Z
+DTSTART:20270731T140000Z
+SUMMARY:Wedding — Alexandru & Adelina
+LOCATION:Restaurant Orhideea\, Lozova
+DESCRIPTION:We joyfully invite you to our wedding.\nSaturday\, 31 July 2027\, 5:00 PM\nRestaurant Orhideea\, Lozova
+END:VEVENT
+END:VCALENDAR
