@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Detailing Studio LAAB — Car Detailing e Tappezzeria Auto a Verona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0b0c10;
+      --surface: #14161d;
+      --surface-2: #1b1e28;
+      --border: #272b38;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      background-image: radial-gradient(circle at 85% 10%, rgba(245,158,11,0.12), transparent 36%),
+                        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 100% 100%, 44px 44px, 44px 44px;
+    }
+    h1, h2, h3, .brand { font-family: 'Chakra Petch', sans-serif; letter-spacing: 0.02em; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(11, 12, 16, 0.88); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      display: flex; align-items: center; justify-content: space-between;
+      min-height: 74px; gap: 16px;
+    }
+    .brand { font-size: 1.2rem; font-weight: 700; text-transform: uppercase; display: flex; align-items: center; gap: 10px; }
+    .brand-dot { width: 10px; height: 10px; background: var(--accent); display: inline-block; transform: rotate(45deg); }
+    .nav-links { display: flex; gap: 24px; font-size: 0.92rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--accent); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 13px 24px; border-radius: 6px; font-weight: 600; font-size: 0.95rem;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .btn-primary { background: var(--accent); color: #0b0c10; }
+    .btn-primary:hover { background: #fbbf24; transform: translateY(-1px); }
+    .btn-outline { border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+    .btn-outline:hover { border-color: var(--accent); color: var(--accent); }
+    .hero { padding: 84px 0 68px; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 40px; align-items: center; }
+    .tag {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 6px 14px; border-radius: 999px;
+      background: var(--accent-soft); color: var(--accent);
+      font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em;
+      margin-bottom: 20px;
+    }
+    .hero h1 { font-size: clamp(2.3rem, 5vw, 3.7rem); line-height: 1.08; margin-bottom: 20px; text-transform: uppercase; }
+    .hero h1 span { color: var(--accent); }
+    .hero p { color: var(--muted); font-size: 1.08rem; max-width: 560px; margin-bottom: 30px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; }
+    .spec-panel {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 28px; position: relative; overflow: hidden;
+    }
+    .spec-panel::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--accent);
+    }
+    .spec-row {
+      display: flex; justify-content: space-between; align-items: baseline;
+      padding: 14px 0; border-bottom: 1px solid var(--border); gap: 12px;
+    }
+    .spec-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .spec-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); }
+    .spec-val { font-family: 'Chakra Petch', sans-serif; font-weight: 600; text-align: right; }
+    section { padding: 72px 0; }
+    .sec-head { margin-bottom: 40px; }
+    .sec-head span { color: var(--accent); font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; }
+    .sec-head h2 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); margin-top: 8px; text-transform: uppercase; }
+    .services-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 10px;
+      padding: 28px; transition: border-color 0.2s;
+    }
+    .card:hover { border-color: var(--accent); }
+    .card-num { font-family: 'Chakra Petch', sans-serif; color: var(--accent); font-size: 0.9rem; font-weight: 700; margin-bottom: 10px; }
+    .card h3 { font-size: 1.25rem; margin-bottom: 10px; }
+    .card p { color: var(--muted); font-size: 0.96rem; }
+    .steps-band { background: var(--surface); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .step { padding: 22px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 8px; }
+    .step strong { display: block; font-family: 'Chakra Petch', sans-serif; font-size: 1.1rem; margin-bottom: 8px; color: var(--accent); }
+    .step p { color: var(--muted); font-size: 0.94rem; }
+    .contact-box {
+      background: linear-gradient(135deg, var(--surface) 0%, #1d202b 100%);
+      border: 1px solid var(--border); border-radius: 14px; padding: 40px;
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 32px; align-items: center;
+    }
+    .info-list { list-style: none; display: grid; gap: 14px; margin-top: 20px; }
+    .info-list li { color: var(--muted); font-size: 0.98rem; }
+    .info-list strong { color: var(--text); display: block; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 2px; }
+    .cta-stack { display: flex; flex-direction: column; gap: 14px; }
+    footer { border-top: 1px solid var(--border); padding: 30px 0; color: var(--muted); font-size: 0.88rem; }
+    .foot-flex { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    @media (max-width: 860px) {
+      .hero-grid, .services-grid, .steps-grid, .contact-box { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .contact-box { padding: 28px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="brand-dot"></span>Detailing Studio LAAB</div>
+      <nav class="nav-links">
+        <a href="#servizi">Servizi</a>
+        <a href="#metodo">Metodo</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+      <a class="btn btn-primary" href="https://wa.me/393458097011?text=Ciao%2C%20vorrei%20richiedere%20informazioni%20sui%20vostri%20servizi%20di%20detailing%20e%20tappezzeria." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="tag">Dossobuono · Villafranca di Verona</div>
+          <h1>Restauro, cura e <span>personalizzazione</span> auto</h1>
+          <p>Detailing Studio LAAB si prende cura di ogni dettaglio del tuo veicolo: dalla tappezzeria e gli interni su misura fino al car detailing completo e agli interventi di personalizzazione.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/393458097011?text=Ciao%2C%20vorrei%20informazioni%20per%20la%20mia%20auto." target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+            <a class="btn btn-outline" href="tel:+393458097011">Chiama +39 345 809 7011</a>
+          </div>
+        </div>
+        <aside class="spec-panel" aria-label="Scheda studio">
+          <div class="spec-row"><span class="spec-label">Sede</span><span class="spec-val">Via Staffali 5/B, Dossobuono (VR)</span></div>
+          <div class="spec-row"><span class="spec-label">Specialità</span><span class="spec-val">Car Detailing &amp; Tappezzeria</span></div>
+          <div class="spec-row"><span class="spec-label">Telefono / WA</span><span class="spec-val">+39 345 809 7011</span></div>
+          <div class="spec-row"><span class="spec-label">Orari</span><span class="spec-val">Da confermare</span></div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="servizi">
+      <div class="container">
+        <div class="sec-head">
+          <span>Lavorazioni in Studio</span>
+          <h2>Servizi dedicati al tuo veicolo</h2>
+        </div>
+        <div class="services-grid">
+          <article class="card">
+            <div class="card-num">01 / TAPPEZZERIA</div>
+            <h3>Tappezzeria e interni su misura</h3>
+            <p>Ripristino e personalizzazione di sedili, pannelli e rivestimenti interni per riportare l'abitacolo alla massima cura estetica e funzionale.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">02 / DETAILING</div>
+            <h3>Car detailing e cura profonda</h3>
+            <p>Pulizia accurata e trattamento delle superfici interne ed esterne per contrastare i segni dell'uso quotidiano e valorizzare l'auto.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">03 / RESTAURO</div>
+            <h3>Restauro dettagli e finiture</h3>
+            <p>Interventi mirati su materiali usurati e componenti dell'abitacolo, eseguiti con precisione artigianale e attenzione a ogni singolo particolare.</p>
+          </article>
+          <article class="card">
+            <div class="card-num">04 / PERSONALIZZAZIONI</div>
+            <h3>Personalizzazioni e installazioni</h3>
+            <p>Soluzioni dedicate per migliorare comfort e praticità del veicolo, valutate su misura in base al modello e alle esigenze del proprietario.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="metodo" class="steps-band">
+      <div class="container">
+        <div class="sec-head">
+          <span>Come lavoriamo</span>
+          <h2>Dalla richiesta alla riconsegna</h2>
+        </div>
+        <div class="steps-grid">
+          <div class="step">
+            <strong>1. Contatto su WhatsApp</strong>
+            <p>Inviaci modello dell'auto e foto della zona su cui desideri intervenire per una prima valutazione rapida.</p>
+          </div>
+          <div class="step">
+            <strong>2. Valutazione in studio</strong>
+            <p>Definiamo insieme materiali, lavorazioni e tempistiche direttamente nella nostra sede di Dossobuono.</p>
+          </div>
+          <div class="step">
+            <strong>3. Lavorazione precisa</strong>
+            <p>Ogni fase viene seguita con cura fino al controllo finale prima della consegna del veicolo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contatti">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <div class="sec-head" style="margin-bottom: 12px;">
+              <span>Contatti diretti</span>
+              <h2>Prenota una valutazione</h2>
+            </div>
+            <p style="color: var(--muted);">Scrivici su WhatsApp o chiamaci per concordare un appuntamento presso il nostro studio.</p>
+            <ul class="info-list">
+              <li><strong>Indirizzo</strong>Via Staffali 5/B, 37069 Dossobuono, Villafranca di Verona (VR)</li>
+              <li><strong>Telefono e WhatsApp</strong><a href="tel:+393458097011">+39 345 809 7011</a></li>
+              <li><strong>Orari</strong>Orari: da confermare</li>
+            </ul>
+          </div>
+          <div class="cta-stack">
+            <a class="btn btn-primary" href="https://wa.me/393458097011?text=Ciao%20Detailing%20Studio%20LAAB%2C%20vorrei%20fissare%20una%20valutazione%20per%20la%20mia%20auto." target="_blank" rel="noopener">Scrivi su WhatsApp</a>
+            <a class="btn btn-outline" href="tel:+393458097011">Chiama +39 345 809 7011</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-flex">
+      <span>Detailing Studio LAAB — Via Staffali 5/B, Dossobuono, Villafranca di Verona (VR)</span>
+      <span>Tel / WhatsApp: +39 345 809 7011 · Orari: da confermare</span>
+    </div>
+  </footer>
+</body>
+</html>

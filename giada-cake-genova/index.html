@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Giada Cake — Cake Design e Torte Artigianali a Genova</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fff8f6;
+      --blush: #f5e4df;
+      --rose: #b45768;
+      --cocoa: #3b262a;
+      --muted: #705a5e;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Nunito Sans', sans-serif;
+      background: var(--bg);
+      color: var(--cocoa);
+      line-height: 1.65;
+    }
+    h1, h2, h3, .brand { font-family: 'Playfair Display', serif; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+    header { padding: 18px 0; background: var(--bg); border-bottom: 1px solid rgba(180,87,104,0.16); position: sticky; top: 0; z-index: 20; }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { font-size: 1.5rem; font-weight: 700; color: var(--rose); }
+    .nav-links { display: flex; gap: 24px; font-size: 0.94rem; color: var(--muted); font-weight: 600; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 26px; border-radius: 999px; font-weight: 700; font-size: 0.92rem;
+      transition: transform 0.2s, background 0.2s;
+    }
+    .btn-rose { background: var(--rose); color: #fff; }
+    .btn-rose:hover { background: #9d4757; transform: translateY(-1px); }
+    .btn-soft { background: var(--blush); color: var(--cocoa); }
+    .btn-soft:hover { background: #edd4cd; }
+    .hero { padding: 68px 0 56px; }
+    .hero-card {
+      background: var(--white); border-radius: 32px; padding: 60px 44px;
+      border: 1px solid rgba(180,87,104,0.16);
+      box-shadow: 0 20px 48px rgba(59,38,42,0.06);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block; background: var(--blush); color: var(--rose);
+      padding: 6px 16px; border-radius: 999px; font-size: 0.82rem; font-weight: 700;
+      letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 18px;
+    }
+    .hero h1 { font-size: clamp(2.3rem, 5.2vw, 3.9rem); line-height: 1.1; margin-bottom: 18px; }
+    .hero h1 em { font-style: italic; color: var(--rose); }
+    .hero p { max-width: 600px; margin: 0 auto 30px; color: var(--muted); font-size: 1.06rem; }
+    .actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+    section { padding: 64px 0; }
+    .sec-head { text-align: center; margin-bottom: 40px; }
+    .sec-head span { color: var(--rose); font-weight: 700; font-size: 0.82rem; text-transform: uppercase; letter-spacing: 0.12em; }
+    .sec-head h2 { font-size: clamp(1.85rem, 3.6vw, 2.6rem); margin-top: 6px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .cake-card {
+      background: var(--white); border-radius: 22px; padding: 30px;
+      border: 1px solid rgba(180,87,104,0.14);
+    }
+    .cake-card h3 { font-size: 1.35rem; color: var(--rose); margin-bottom: 10px; }
+    .cake-card p { color: var(--muted); font-size: 0.96rem; }
+    .steps { background: var(--blush); border-radius: 28px; padding: 48px 36px; }
+    .step-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 28px; }
+    .step-box { background: var(--white); border-radius: 18px; padding: 24px; }
+    .step-num {
+      width: 34px; height: 34px; border-radius: 50%; background: var(--rose); color: #fff;
+      display: inline-flex; align-items: center; justify-content: center; font-weight: 700; margin-bottom: 12px;
+    }
+    .step-box h3 { font-size: 1.15rem; margin-bottom: 8px; }
+    .step-box p { color: var(--muted); font-size: 0.93rem; }
+    .contact-panel {
+      background: var(--cocoa); color: #fff; border-radius: 28px; padding: 44px 38px;
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 30px; align-items: center;
+    }
+    .contact-panel p { color: rgba(255,255,255,0.82); margin-top: 10px; }
+    .contact-meta { list-style: none; display: grid; gap: 12px; margin-top: 20px; font-size: 0.96rem; }
+    .contact-meta strong { color: #f5c9d0; }
+    footer { padding: 32px 0; text-align: center; color: var(--muted); font-size: 0.88rem; }
+    @media (max-width: 800px) {
+      .grid-4, .step-grid, .contact-panel { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+      .hero-card { padding: 40px 22px; }
+      .steps, .contact-panel { padding: 32px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Giada Cake</div>
+      <nav class="nav-links">
+        <a href="#creazioni">Creazioni</a>
+        <a href="#ordini">Come Ordinare</a>
+        <a href="#contatti">Contatti</a>
+      </nav>
+      <a class="btn btn-rose" href="https://wa.me/393483990746?text=Ciao%20Giada%2C%20vorrei%20informazioni%20per%20una%20torta%20personalizzata." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-card">
+          <div class="badge">Si riceve su appuntamento · Genova</div>
+          <h1>Torte e dolci artigianali <em>per ogni occasione</em></h1>
+          <p>Giada Cake realizza torte personalizzate, Lambeth cake, cupcake e dolci decorati a mano a Genova, con consegne a domicilio su Liguria e Piemonte.</p>
+          <div class="actions">
+            <a class="btn btn-rose" href="https://wa.me/393483990746?text=Ciao%20Giada%2C%20vorrei%20richiedere%20info%20per%20un%20ordine." target="_blank" rel="noopener">Prenota su WhatsApp</a>
+            <a class="btn btn-soft" href="tel:+393483990746">Chiama +39 348 399 0746</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="creazioni">
+      <div class="container">
+        <div class="sec-head">
+          <span>Laboratorio Artigianale</span>
+          <h2>Le nostre creazioni su misura</h2>
+        </div>
+        <div class="grid-4">
+          <article class="cake-card">
+            <h3>Torte Personalizzate &amp; Lambeth Cake</h3>
+            <p>Torte realizzate su misura per compleanni, nascite e feste, con decorazioni eleganti e abbinamenti di gusti concordati insieme.</p>
+          </article>
+          <article class="cake-card">
+            <h3>Matrimoni e Cerimonie</h3>
+            <p>Creazioni raffinate per promesse di matrimonio, battesimi e ricorrenze speciali, studiate per armonizzarsi con lo stile dell'evento.</p>
+          </article>
+          <article class="cake-card">
+            <h3>Cupcake e Dolci a Tema</h3>
+            <p>Cupcake decorati, biscotti e piccole dolcezze personalizzate per cene in famiglia, feste ed eventi aziendali.</p>
+          </article>
+          <article class="cake-card">
+            <h3>Festività e Ricorrenze</h3>
+            <p>Edizioni dedicate ai momenti di festa con farciture golose e decorazioni fatte a mano su prenotazione.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ordini" style="padding-top: 0;">
+      <div class="container">
+        <div class="steps">
+          <div class="sec-head" style="margin-bottom: 10px;">
+            <span>Prenotazione Semplice</span>
+            <h2>Come richiedere la tua torta</h2>
+          </div>
+          <div class="step-grid">
+            <div class="step-box">
+              <div class="step-num">1</div>
+              <h3>Scrivici su WhatsApp</h3>
+              <p>Invia un messaggio al +39 348 399 0746 indicando la data dell'evento e il numero indicativo di ospiti.</p>
+            </div>
+            <div class="step-box">
+              <div class="step-num">2</div>
+              <h3>Scegli tema e gusti</h3>
+              <p>Definiamo insieme stile, colori, farciture e dettagli decorativi della tua creazione.</p>
+            </div>
+            <div class="step-box">
+              <div class="step-num">3</div>
+              <h3>Ritiro o consegna</h3>
+              <p>Ritiro su appuntamento in Via Sestri 102r a Genova oppure consegna a domicilio su Liguria e Piemonte.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contatti" style="padding-top: 0;">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <h2 style="font-size: 2rem;">Parliamo del tuo evento</h2>
+            <p>Si riceve su appuntamento. Contattaci su WhatsApp per disponibilità e informazioni personalizzate.</p>
+            <ul class="contact-meta">
+              <li><strong>Indirizzo:</strong> Via Sestri 102r, Genova (GE)</li>
+              <li><strong>Consegne:</strong> A domicilio su Liguria e Piemonte</li>
+              <li><strong>Telefono / WhatsApp:</strong> <a href="tel:+393483990746">+39 348 399 0746</a></li>
+              <li><strong>Orari:</strong> Orari: da confermare</li>
+            </ul>
+          </div>
+          <div style="display: flex; flex-direction: column; gap: 14px;">
+            <a class="btn btn-rose" href="https://wa.me/393483990746?text=Ciao%20Giada%20Cake%2C%20vorrei%20informazioni%20per%20una%20torta." target="_blank" rel="noopener">Scrivi su WhatsApp</a>
+            <a class="btn" style="background: rgba(255,255,255,0.14); color: #fff;" href="tel:+393483990746">Chiama +39 348 399 0746</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Giada Cake — Via Sestri 102r, Genova (GE) · Tel / WhatsApp: +39 348 399 0746 · Orari: da confermare
+    </div>
+  </footer>
+</body>
+</html>

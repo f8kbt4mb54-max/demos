@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Pizzeria Tweet — Pizzeria Artigianale a Quartu Sant'Elena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --cream: #fff9f2;
+      --warm: #f6eadc;
+      --terra: #c84b31;
+      --olive: #2d4739;
+      --espresso: #231a16;
+      --muted: #65574f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--espresso);
+      line-height: 1.65;
+    }
+    h1, h2, h3, .brand { font-family: 'Fraunces', serif; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+    header { padding: 18px 0; border-bottom: 1px solid rgba(35,26,22,0.1); background: var(--cream); position: sticky; top: 0; z-index: 20; }
+    .nav { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { font-size: 1.45rem; font-weight: 700; color: var(--terra); }
+    .links { display: flex; gap: 24px; font-weight: 500; font-size: 0.95rem; color: var(--muted); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 26px; border-radius: 999px; font-weight: 700; font-size: 0.94rem;
+      transition: transform 0.2s, opacity 0.2s;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-terra { background: var(--terra); color: #fff; }
+    .btn-olive { background: var(--olive); color: #fff; }
+    .btn-ghost { border: 1.5px solid var(--espresso); color: var(--espresso); }
+    .hero { padding: 64px 0 48px; text-align: center; }
+    .arch {
+      background: linear-gradient(180deg, var(--warm) 0%, #fff4e8 100%);
+      border-radius: 220px 220px 28px 28px;
+      padding: 72px 36px 56px;
+      border: 1px solid rgba(200,75,49,0.2);
+    }
+    .pill {
+      display: inline-block; padding: 6px 16px; border-radius: 999px;
+      background: rgba(45,71,57,0.12); color: var(--olive);
+      font-weight: 700; font-size: 0.82rem; letter-spacing: 0.05em; text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+    .hero h1 { font-size: clamp(2.3rem, 5vw, 3.8rem); line-height: 1.08; margin-bottom: 18px; }
+    .hero p { max-width: 600px; margin: 0 auto 30px; color: var(--muted); font-size: 1.08rem; }
+    .cta-row { display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; }
+    .highlights { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 32px; }
+    .hi-box { background: #fff; border-radius: 16px; padding: 22px; border: 1px solid rgba(35,26,22,0.08); text-align: left; }
+    .hi-box strong { display: block; font-family: 'Fraunces', serif; font-size: 1.12rem; color: var(--olive); margin-bottom: 6px; }
+    .hi-box span { color: var(--muted); font-size: 0.93rem; }
+    section { padding: 64px 0; }
+    .sec-title { text-align: center; margin-bottom: 40px; }
+    .sec-title span { color: var(--terra); font-weight: 700; font-size: 0.84rem; text-transform: uppercase; letter-spacing: 0.08em; }
+    .sec-title h2 { font-size: clamp(1.8rem, 3.5vw, 2.5rem); margin-top: 6px; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+    .panel { background: #fff; border-radius: 20px; padding: 32px; border: 1px solid rgba(35,26,22,0.09); }
+    .panel h3 { font-size: 1.35rem; margin-bottom: 12px; color: var(--terra); }
+    .panel p { color: var(--muted); margin-bottom: 14px; }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+    .tag-list span { background: var(--warm); color: var(--espresso); padding: 6px 14px; border-radius: 999px; font-size: 0.86rem; font-weight: 500; }
+    .order-band { background: var(--olive); color: #fff; border-radius: 24px; padding: 48px 36px; }
+    .order-band h2 { font-size: clamp(1.7rem, 3.2vw, 2.3rem); margin-bottom: 12px; }
+    .order-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin: 28px 0 32px; }
+    .order-step { background: rgba(255,255,255,0.1); border-radius: 14px; padding: 22px; }
+    .order-step b { display: block; font-family: 'Fraunces', serif; font-size: 1.1rem; margin-bottom: 6px; color: #ffd9c7; }
+    .order-step p { font-size: 0.93rem; color: rgba(255,255,255,0.88); }
+    .info-bar {
+      margin-top: 32px; background: var(--warm); border-radius: 20px; padding: 32px;
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px;
+    }
+    .info-item small { display: block; text-transform: uppercase; letter-spacing: 0.08em; color: var(--terra); font-weight: 700; font-size: 0.78rem; margin-bottom: 4px; }
+    .info-item div { font-weight: 700; font-size: 1.02rem; }
+    footer { padding: 30px 0 42px; text-align: center; color: var(--muted); font-size: 0.88rem; }
+    @media (max-width: 800px) {
+      .highlights, .two-col, .order-grid, .info-bar { grid-template-columns: 1fr; }
+      .links { display: none; }
+      .arch { border-radius: 48px 48px 24px 24px; padding: 48px 22px; }
+      .order-band { padding: 34px 22px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Pizzeria Tweet</div>
+      <nav class="links">
+        <a href="#proposta">La Pizzeria</a>
+        <a href="#prenota">Come Ordinare</a>
+        <a href="#dove-siamo">Contatti</a>
+      </nav>
+      <a class="btn btn-terra" href="https://wa.me/393408090910?text=Ciao%20Pizzeria%20Tweet%2C%20vorrei%20prenotare%20delle%20pizze." target="_blank" rel="noopener">Ordina su WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="arch">
+          <div class="pill">Quartu Sant'Elena · Via Portogallo 54</div>
+          <h1>Pizza artigianale, sfornata calda ogni sera</h1>
+          <p>Pizzeria Tweet prepara pizze artigianali e pizze al taglio a Quartu Sant'Elena. Prenota facilmente telefonicamente o direttamente su WhatsApp.</p>
+          <div class="cta-row">
+            <a class="btn btn-terra" href="https://wa.me/393408090910?text=Ciao%20Pizzeria%20Tweet%2C%20vorrei%20fare%20un%20ordine." target="_blank" rel="noopener">Prenota su WhatsApp</a>
+            <a class="btn btn-ghost" href="tel:+393408090910">Chiama +39 340 809 0910</a>
+          </div>
+        </div>
+        <div class="highlights">
+          <div class="hi-box">
+            <strong>Produzione artigianale</strong>
+            <span>Impasti preparati con cura per pizze leggere, fragranti e ricche di gusto.</span>
+          </div>
+          <div class="hi-box">
+            <strong>Asporto e prenotazioni</strong>
+            <span>Prenota il tuo ordine in anticipo via WhatsApp o telefono per ridurre l'attesa.</span>
+          </div>
+          <div class="hi-box">
+            <strong>Nel cuore di Quartu</strong>
+            <span>Ci trovi in Via Portogallo 54, facilmente raggiungibile per il ritiro serale.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proposta">
+      <div class="container">
+        <div class="sec-title">
+          <span>La Nostra Proposta</span>
+          <h2>Tradizione e semplicità</h2>
+        </div>
+        <div class="two-col">
+          <div class="panel">
+            <h3>Pizze tonde e pizze al taglio</h3>
+            <p>Dalle pizze classiche alle combinazioni più golose, prepariamo ogni ordinazione al momento per portare a casa tutto il profumo del forno.</p>
+            <div class="tag-list">
+              <span>Pizze classiche</span>
+              <span>Pizze speciali</span>
+              <span>Pizze al taglio</span>
+              <span>Asporto</span>
+            </div>
+          </div>
+          <div class="panel">
+            <h3>Ordini rapidi su WhatsApp</h3>
+            <p>Scrivici il tuo ordine su WhatsApp indicando le pizze scelte e l'orario di ritiro preferito: ti confermiamo subito la preparazione.</p>
+            <div class="tag-list">
+              <span>WhatsApp +39 340 809 0910</span>
+              <span>Ritiro in pizzeria</span>
+              <span>Conferma rapida</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prenota" style="padding-top: 0;">
+      <div class="container">
+        <div class="order-band">
+          <h2>Prenota la tua pizza in 3 semplici passi</h2>
+          <p style="color: rgba(255,255,255,0.85);">Senza lunghe attese: ordina direttamente dal tuo telefono.</p>
+          <div class="order-grid">
+            <div class="order-step">
+              <b>1. Invia un messaggio</b>
+              <p>Apri la chat WhatsApp al +39 340 809 0910 o chiamaci direttamente.</p>
+            </div>
+            <div class="order-step">
+              <b>2. Scegli le tue pizze</b>
+              <p>Indica i gusti desiderati, eventuali modifiche e l'orario preferito.</p>
+            </div>
+            <div class="order-step">
+              <b>3. Passa a ritirare</b>
+              <p>Vieni in Via Portogallo 54 a Quartu Sant'Elena e goditi la tua pizza appena sfornata.</p>
+            </div>
+          </div>
+          <div class="cta-row" style="justify-content: flex-start;">
+            <a class="btn btn-terra" href="https://wa.me/393408090910?text=Ciao%20Pizzeria%20Tweet%2C%20vorrei%20ordinare%20le%20seguenti%20pizze%3A" target="_blank" rel="noopener">Scrivi su WhatsApp</a>
+            <a class="btn" style="background: rgba(255,255,255,0.16); color: #fff;" href="tel:+393408090910">Chiama +39 340 809 0910</a>
+          </div>
+        </div>
+
+        <div id="dove-siamo" class="info-bar">
+          <div class="info-item">
+            <small>Indirizzo</small>
+            <div>Via Portogallo 54, 09045 Quartu Sant'Elena (CA)</div>
+          </div>
+          <div class="info-item">
+            <small>Telefono e WhatsApp</small>
+            <div><a href="tel:+393408090910">+39 340 809 0910</a></div>
+          </div>
+          <div class="info-item">
+            <small>Orari</small>
+            <div>Orari: da confermare</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      Pizzeria Tweet — Via Portogallo 54, Quartu Sant'Elena (CA) · Tel / WhatsApp: +39 340 809 0910 · Orari: da confermare
+    </div>
+  </footer>
+</body>
+</html>

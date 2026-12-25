@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CazanService Chișinău — Reparație Cazane la Domiciliu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F7F3EE;
+      --ink: #16191D;
+      --muted: #555B64;
+      --accent: #D95D24;
+      --accent-dark: #B54716;
+      --panel: #16191D;
+      --card: #FFFFFF;
+      --line: #E2DBD1;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    h1, h2, h3, .brand { font-family: 'Space Grotesk', sans-serif; letter-spacing: -0.02em; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    header { border-bottom: 1px solid var(--line); background: var(--bg); position: sticky; top: 0; z-index: 10; }
+    .nav { display: flex; justify-content: space-between; align-items: center; height: 72px; gap: 16px; }
+    .brand { font-size: 1.25rem; font-weight: 700; display: flex; align-items: center; gap: 10px; }
+    .brand-dot { width: 12px; height: 12px; background: var(--accent); border-radius: 3px; display: inline-block; }
+    .nav-phone { font-weight: 600; font-size: 0.95rem; padding: 10px 16px; border: 1.5px solid var(--ink); border-radius: 8px; transition: 0.2s; }
+    .nav-phone:hover { background: var(--ink); color: #fff; }
+    .hero { padding: 56px 0 64px; }
+    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.85fr; gap: 36px; align-items: stretch; }
+    .eyebrow { display: inline-block; font-size: 0.8rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 16px; }
+    .hero h1 { font-size: clamp(2.1rem, 4.2vw, 3.3rem); line-height: 1.08; margin-bottom: 20px; }
+    .hero p { font-size: 1.08rem; color: var(--muted); max-width: 540px; margin-bottom: 28px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 14px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 15px 26px; border-radius: 10px; font-weight: 600; font-size: 0.98rem; transition: 0.2s; }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); }
+    .btn-outline { background: transparent; border: 1.5px solid var(--ink); color: var(--ink); }
+    .btn-outline:hover { background: var(--ink); color: #fff; }
+    .hero-panel { background: var(--panel); color: #F7F3EE; border-radius: 18px; padding: 32px; display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+    .panel-title { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.1em; color: #F0A37E; font-weight: 600; }
+    .spec-list { list-style: none; display: grid; gap: 18px; }
+    .spec-list li { border-left: 3px solid var(--accent); padding-left: 16px; }
+    .spec-list strong { display: block; font-size: 1.02rem; margin-bottom: 2px; }
+    .spec-list span { font-size: 0.9rem; color: #B8C0CC; }
+    .panel-foot { border-top: 1px solid #2A3038; padding-top: 16px; font-size: 0.9rem; color: #CBD2DC; }
+    .steps { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 52px 0; }
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; margin-top: 28px; }
+    .step-card { padding: 24px; background: var(--bg); border-radius: 14px; border: 1px solid var(--line); }
+    .step-num { font-family: 'Space Grotesk', sans-serif; font-size: 1.5rem; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
+    .services { padding: 64px 0; }
+    .sec-head { max-width: 620px; margin-bottom: 32px; }
+    .sec-head h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); margin-bottom: 10px; }
+    .sec-head p { color: var(--muted); }
+    .srv-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .srv { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 26px; }
+    .srv h3 { font-size: 1.15rem; margin-bottom: 8px; }
+    .srv p { color: var(--muted); font-size: 0.95rem; }
+    .contact-band { background: var(--panel); color: #fff; padding: 56px 0; }
+    .contact-flex { display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; }
+    .contact-meta { display: grid; gap: 6px; color: #CBD2DC; font-size: 0.95rem; margin-top: 12px; }
+    footer { background: #101216; color: #8B93A0; padding: 22px 0; font-size: 0.85rem; text-align: center; }
+    @media (max-width: 820px) {
+      .hero-grid, .steps-grid, .srv-grid { grid-template-columns: 1fr; }
+      .nav-phone { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="brand-dot"></span> CazanService Chișinău</div>
+      <a class="nav-phone" href="tel:+37376713994">+373 76 713 994</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Intervenții la domiciliu · mun. Chișinău</span>
+          <h1>Reparație cazane și plăci electronice cu garanție.</h1>
+          <p>Servicii de diagnosticare, reparație și întreținere a cazanelor termice la domiciliu în Chișinău. Peste 10 ani de experiență practică, studii în domeniu și piese de schimb în stoc.</p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://wa.me/37376713994" target="_blank" rel="noopener">Scrie pe WhatsApp</a>
+            <a class="btn btn-outline" href="tel:+37376713994">Sună: +373 76 713 994</a>
+          </div>
+        </div>
+        <aside class="hero-panel">
+          <div class="panel-title">Date rapide de intervenție</div>
+          <ul class="spec-list">
+            <li><strong>Experiență de 10 ani</strong><span>Meșter calificat cu studii în domeniul instalațiilor termice.</span></li>
+            <li><strong>Garanție de la 6 luni</strong><span>Pentru lucrările efectuate și plăcile electronice reparate.</span></li>
+            <li><strong>Piese în stoc &amp; termostate</strong><span>Componente disponibile pentru remediere rapidă și montaj termostate.</span></li>
+          </ul>
+          <div class="panel-foot">Zonă de lucru: mun. Chișinău · Program: de confirmat</div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="steps">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Cum decurge intervenția</h2>
+          <p>Ne contactați prin apel sau mesaj pe WhatsApp, iar noi stabilim detaliile vizitei la domiciliu.</p>
+        </div>
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">01</div>
+            <h3>Descrierea defecțiunii</h3>
+            <p>Ne trimiteți modelul cazanului și codul de eroare sau problema observată pe WhatsApp.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">02</div>
+            <h3>Diagnosticare la domiciliu</h3>
+            <p>Verificăm componentele mecanice și electronice pentru a identifica cauza exactă.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">03</div>
+            <h3>Reparație cu garanție</h3>
+            <p>Remediere cu piese din stoc, testare completă și garanție de la 6 luni.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services">
+      <div class="container">
+        <div class="sec-head">
+          <h2>Servicii pentru cazane termice</h2>
+          <p>Acoperim atât intervențiile urgente, cât și reparațiile electronice specializate.</p>
+        </div>
+        <div class="srv-grid">
+          <div class="srv">
+            <h3>Reparații cazane la domiciliu</h3>
+            <p>Diagnosticare și remediere defecțiuni pentru cazane de încălzire în municipiul Chișinău.</p>
+          </div>
+          <div class="srv">
+            <h3>Reparația plăcii electronice</h3>
+            <p>Depanare și restaurare plăci electronice de comandă, cu garanție oferită pentru lucrare.</p>
+          </div>
+          <div class="srv">
+            <h3>Piese de schimb în stoc</h3>
+            <p>Disponibilitate pentru piese esențiale de cazan cu garanție, pentru reducerea timpului de așteptare.</p>
+          </div>
+          <div class="srv">
+            <h3>Termostate și instalare</h3>
+            <p>Furnizare și montaj termostate de cameră pentru controlul eficient al temperaturii.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-band">
+      <div class="container contact-flex">
+        <div>
+          <h2>Aveți o problemă cu cazanul?</h2>
+          <div class="contact-meta">
+            <span>Telefon / WhatsApp: <a href="tel:+37376713994" style="color:#fff;font-weight:600;">+373 76 713 994</a></span>
+            <span>Zonă: mun. Chișinău</span>
+            <span>Program: de confirmat</span>
+          </div>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://wa.me/37376713994" target="_blank" rel="noopener">Deschide WhatsApp</a>
+          <a class="btn btn-outline" style="border-color:#fff;color:#fff;" href="tel:+37376713994">Apel telefonic</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">CazanService Chișinău · Reparație cazane la domiciliu · +373 76 713 994</div>
+  </footer>
+</body>
+</html>

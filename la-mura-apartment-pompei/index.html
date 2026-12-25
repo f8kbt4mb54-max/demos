@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>La Mura Apartment — Casa Vacanze a Pompei</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --stone: #faf7f2;
+      --sand: #efe7da;
+      --teal: #1d3b3e;
+      --brass: #b88b58;
+      --ink: #242624;
+      --muted: #61645f;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background: var(--stone);
+      color: var(--ink);
+      line-height: 1.7;
+    }
+    h1, h2, h3, .serif { font-family: 'Cormorant Garamond', serif; }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
+    header { padding: 20px 0; border-bottom: 1px solid rgba(29,59,62,0.12); background: var(--stone); }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .wordmark { font-family: 'Cormorant Garamond', serif; font-size: 1.65rem; font-weight: 700; color: var(--teal); letter-spacing: 0.03em; }
+    .menu { display: flex; gap: 26px; font-size: 0.9rem; color: var(--muted); }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+      padding: 13px 26px; border-radius: 4px; font-weight: 600; font-size: 0.9rem; letter-spacing: 0.03em;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-teal { background: var(--teal); color: #fff; }
+    .btn-teal:hover { background: #152c2e; transform: translateY(-1px); }
+    .btn-brass { background: var(--brass); color: #fff; }
+    .btn-brass:hover { background: #a37847; }
+    .btn-line { border: 1px solid var(--teal); color: var(--teal); }
+    .hero { padding: 80px 0 64px; }
+    .hero-split { display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 44px; align-items: center; }
+    .eyebrow { color: var(--brass); text-transform: uppercase; font-size: 0.78rem; font-weight: 600; letter-spacing: 0.16em; margin-bottom: 14px; }
+    .hero h1 { font-size: clamp(2.6rem, 5.4vw, 4.3rem); line-height: 1.05; color: var(--teal); font-weight: 600; margin-bottom: 20px; }
+    .hero h1 em { font-style: italic; color: var(--brass); }
+    .hero p { color: var(--muted); font-size: 1.04rem; max-width: 540px; margin-bottom: 28px; }
+    .direct-card {
+      background: var(--teal); color: #f8f5ef; padding: 36px 30px; border-radius: 8px;
+      box-shadow: 0 18px 40px rgba(29,59,62,0.12);
+    }
+    .direct-card h2 { font-size: 1.85rem; margin-bottom: 10px; font-weight: 600; }
+    .direct-card p { color: rgba(248,245,239,0.82); font-size: 0.94rem; margin-bottom: 22px; }
+    .direct-meta { border-top: 1px solid rgba(248,245,239,0.18); padding-top: 16px; margin-top: 18px; font-size: 0.88rem; color: rgba(248,245,239,0.84); display: grid; gap: 6px; }
+    section { padding: 68px 0; }
+    .sand-band { background: var(--sand); }
+    .sec-label { font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.16em; color: var(--brass); font-weight: 600; }
+    .sec-h { font-size: clamp(2rem, 3.8vw, 2.9rem); color: var(--teal); margin: 8px 0 32px; font-weight: 600; }
+    .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .feat { background: var(--stone); padding: 30px 26px; border-radius: 6px; border: 1px solid rgba(29,59,62,0.1); }
+    .feat h3 { font-size: 1.5rem; color: var(--teal); margin-bottom: 10px; }
+    .feat p { color: var(--muted); font-size: 0.95rem; }
+    .location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center; }
+    .quote-box { border-left: 3px solid var(--brass); padding-left: 22px; color: var(--muted); font-size: 1.02rem; }
+    .detail-list { list-style: none; display: grid; gap: 14px; background: #fff; padding: 30px; border-radius: 8px; border: 1px solid rgba(29,59,62,0.1); }
+    .detail-list li { display: flex; justify-content: space-between; gap: 16px; border-bottom: 1px solid rgba(29,59,62,0.08); padding-bottom: 12px; font-size: 0.94rem; }
+    .detail-list li:last-child { border-bottom: none; padding-bottom: 0; }
+    .detail-list span { color: var(--muted); }
+    footer { border-top: 1px solid rgba(29,59,62,0.14); padding: 30px 0; color: var(--muted); font-size: 0.88rem; }
+    .foot { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    @media (max-width: 840px) {
+      .hero-split, .features, .location-grid { grid-template-columns: 1fr; }
+      .menu { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container top">
+      <div class="wordmark">La Mura Apartment</div>
+      <nav class="menu">
+        <a href="#appartamento">L'Appartamento</a>
+        <a href="#posizione">Pompei</a>
+        <a href="#contatti">Prenota</a>
+      </nav>
+      <a class="btn btn-teal" href="https://wa.me/393450869080?text=Buongiorno%2C%20vorrei%20verificare%20la%20disponibilit%C3%A0%20di%20La%20Mura%20Apartment%20a%20Pompei." target="_blank" rel="noopener">WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-split">
+        <div>
+          <div class="eyebrow">Traversa Pironti 12 · Pompei (NA)</div>
+          <h1>La vostra casa <em>a Pompei</em></h1>
+          <p>Un appartamento curato nei dettagli, pensato per offrire un soggiorno sereno e accogliente a pochi passi dal cuore di Pompei e dai suoi celebri Scavi archeologici.</p>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+            <a class="btn btn-teal" href="https://wa.me/393450869080?text=Buongiorno%2C%20vorrei%20informazioni%20per%20un%20soggiorno%20a%20La%20Mura%20Apartment." target="_blank" rel="noopener">Richiedi disponibilità su WhatsApp</a>
+            <a class="btn btn-line" href="tel:+393450869080">Chiama +39 345 086 9080</a>
+          </div>
+        </div>
+        <aside class="direct-card">
+          <h2>Prenotazione diretta</h2>
+          <p>Scrivici su WhatsApp indicando le date desiderate e il numero di ospiti per ricevere disponibilità e tutte le informazioni sul soggiorno.</p>
+          <a class="btn btn-brass" style="width: 100%;" href="https://wa.me/393450869080?text=Buongiorno%20La%20Mura%20Apartment%2C%20vorrei%20conoscere%20la%20disponibilit%C3%A0%20per%20le%20seguenti%20date%3A" target="_blank" rel="noopener">Scrivi su WhatsApp</a>
+          <div class="direct-meta">
+            <div><strong>Telefono / WA:</strong> +39 345 086 9080</div>
+            <div><strong>Check-in / Orari:</strong> Orari: da confermare</div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section id="appartamento" class="sand-band">
+      <div class="container">
+        <div class="sec-label">Ospitalità curata</div>
+        <h2 class="sec-h">Dettagli che fanno sentire a casa</h2>
+        <div class="features">
+          <article class="feat">
+            <h3>Ambienti accoglienti</h3>
+            <p>Colori caldi, biancheria fresca e spazi ordinati pensati per rallentare e godersi il riposo dopo una giornata di visite.</p>
+          </article>
+          <article class="feat">
+            <h3>Posizione a Pompei</h3>
+            <p>Situato in Traversa Pironti 12, in posizione comoda per raggiungere il centro, la stazione e l'area archeologica di Pompei.</p>
+          </article>
+          <article class="feat">
+            <h3>Contatto diretto</h3>
+            <p>Nessun intermediario: parli direttamente con noi su WhatsApp per organizzare arrivo, esigenze particolari e consigli sul territorio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="posizione">
+      <div class="container location-grid">
+        <div>
+          <div class="sec-label">Scopri il territorio</div>
+          <h2 class="sec-h" style="margin-bottom: 18px;">Un punto di partenza ideale</h2>
+          <div class="quote-box">
+            Soggiornare a Pompei permette di visitare con calma gli Scavi archeologici, passeggiare nel centro cittadino e muoversi agevolmente verso la Costiera e il Golfo di Napoli.
+          </div>
+        </div>
+        <ul id="contatti" class="detail-list">
+          <li><span>Struttura</span><strong>La Mura Apartment</strong></li>
+          <li><span>Indirizzo</span><strong>Traversa Pironti 12, 80045 Pompei (NA)</strong></li>
+          <li><span>WhatsApp / Tel</span><strong><a href="tel:+393450869080">+39 345 086 9080</a></strong></li>
+          <li><span>Orari</span><strong>Orari: da confermare</strong></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot">
+      <span>La Mura Apartment — Traversa Pironti 12, 80045 Pompei (NA)</span>
+      <span>Tel / WhatsApp: +39 345 086 9080 · Orari: da confermare</span>
+    </div>
+  </footer>
+</body>
+</html>
