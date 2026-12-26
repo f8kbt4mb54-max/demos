@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Venere Parrucchieri — Casapulla &amp; Casoria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #F4F1EC;
+      --paper: #FFFFFF;
+      --ink: #141414;
+      --muted: #5E5954;
+      --sand: #D9C7B2;
+      --umber: #7C5338;
+      --line: #DDD5CA;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Work Sans', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+    header {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--ink);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .masthead {
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .masthead strong {
+      font-family: 'Bodoni Moda', serif;
+      font-size: 1.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      display: block;
+      line-height: 1;
+    }
+    .masthead span {
+      font-size: 0.72rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--umber);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 24px;
+      text-decoration: none;
+      font-size: 0.84rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      transition: all 0.15s ease;
+    }
+    .btn-dark { background: var(--ink); color: #fff; }
+    .btn-dark:hover { background: var(--umber); }
+    .btn-border { border: 1px solid var(--ink); color: var(--ink); }
+    .btn-border:hover { background: var(--ink); color: #fff; }
+    .hero {
+      padding: 60px 0 48px;
+      border-bottom: 1px solid var(--line);
+      display: grid;
+      grid-template-columns: 1.25fr 0.75fr;
+      gap: 40px;
+      align-items: end;
+    }
+    .eyebrow {
+      font-size: 0.76rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--umber);
+      margin-bottom: 16px;
+      display: block;
+    }
+    h1 {
+      font-family: 'Bodoni Moda', serif;
+      font-size: clamp(2.5rem, 5.8vw, 4.3rem);
+      font-weight: 500;
+      line-height: 1.02;
+      margin-bottom: 20px;
+    }
+    h1 em { font-style: italic; color: var(--umber); }
+    .hero p { color: var(--muted); max-width: 520px; margin-bottom: 28px; }
+    .hero-btns { display: flex; flex-wrap: wrap; gap: 12px; }
+    .salons-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 28px 24px;
+    }
+    .salons-card h2 {
+      font-family: 'Bodoni Moda', serif;
+      font-size: 1.35rem;
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+    .sede { margin-bottom: 14px; }
+    .sede:last-child { margin-bottom: 0; }
+    .sede strong {
+      display: block;
+      font-size: 0.78rem;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--umber);
+    }
+    .sede span { font-size: 0.94rem; color: var(--ink); }
+    section { padding: 48px 0; }
+    .menu-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+    .menu-head h2 {
+      font-family: 'Bodoni Moda', serif;
+      font-size: clamp(1.8rem, 3.2vw, 2.4rem);
+      font-weight: 500;
+    }
+    .menu-head small { font-size: 0.84rem; color: var(--muted); }
+    .service-list {
+      border-top: 1px solid var(--ink);
+    }
+    .service-row {
+      display: grid;
+      grid-template-columns: 0.35fr 1fr;
+      gap: 20px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+      align-items: baseline;
+    }
+    .service-row h3 {
+      font-family: 'Bodoni Moda', serif;
+      font-size: 1.35rem;
+      font-weight: 500;
+    }
+    .service-row p { color: var(--muted); font-size: 0.95rem; }
+    .wa-strip {
+      background: var(--sand);
+      padding: 38px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .wa-strip h2 {
+      font-family: 'Bodoni Moda', serif;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+    .wa-strip p { color: #3E332B; max-width: 560px; font-size: 0.95rem; }
+    .foot-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding-top: 12px;
+    }
+    .foot-box {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      padding: 22px;
+    }
+    .foot-box h4 {
+      font-size: 0.72rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--umber);
+      margin-bottom: 8px;
+    }
+    .foot-box p, .foot-box a { font-size: 0.94rem; color: var(--ink); text-decoration: none; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 26px 0 40px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    @media (max-width: 800px) {
+      .hero, .service-row, .foot-grid { grid-template-columns: 1fr; }
+      header { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="masthead" href="#">
+        <strong>Venere</strong>
+        <span>Parrucchieri · Gianluca Caiafa</span>
+      </a>
+      <a class="btn btn-dark" href="https://wa.me/393793834033" target="_blank" rel="noopener">Prenota su WhatsApp</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <span class="eyebrow">Casapulla (CE) &amp; Casoria (NA)</span>
+          <h1>Stile, cura e <em>identità</em> per i tuoi capelli.</h1>
+          <p>Salone Venere Parrucchieri di Gianluca Caiafa. Prenota il tuo appuntamento presso la sede di Casapulla o Casoria utilizzando il nostro numero WhatsApp ufficiale.</p>
+          <div class="hero-btns">
+            <a class="btn btn-dark" href="https://wa.me/393793834033" target="_blank" rel="noopener">WhatsApp Ufficiale</a>
+            <a class="btn btn-border" href="https://www.instagram.com/venere_parrucchieri/" target="_blank" rel="noopener">@venere_parrucchieri</a>
+          </div>
+        </div>
+        <aside class="salons-card">
+          <svg width="44" height="44" viewBox="0 0 44 44" fill="none" style="margin-bottom:12px" aria-hidden="true">
+            <circle cx="13" cy="31" r="5" stroke="#7C5338" stroke-width="1.8"/>
+            <circle cx="31" cy="31" r="5" stroke="#7C5338" stroke-width="1.8"/>
+            <path d="M16.5 27L29 9M27.5 27L15 9" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+          <h2>Le nostre sedi</h2>
+          <div class="sede">
+            <strong>Casapulla (CE)</strong>
+            <span>Via Nazionale Appia, 372</span>
+          </div>
+          <div class="sede">
+            <strong>Casoria (NA)</strong>
+            <span>Piazza Ludovico, 64</span>
+          </div>
+        </aside>
+      </section>
+
+      <section>
+        <div class="menu-head">
+          <h2>Servizi del salone</h2>
+          <small>Servizi indicativi · Consulenza e disponibilità su WhatsApp</small>
+        </div>
+        <div class="service-list">
+          <div class="service-row">
+            <h3>Taglio &amp; Piega</h3>
+            <p>Tagli personalizzati e styling pensati per valorizzare lineamenti, movimento naturale e praticità quotidiana.</p>
+          </div>
+          <div class="service-row">
+            <h3>Colore &amp; Schiariture</h3>
+            <p>Consulenza colore e tecniche di schiaritura studiate su misura per illuminare la chioma con equilibrio.</p>
+          </div>
+          <div class="service-row">
+            <h3>Trattamenti Capelli</h3>
+            <p>Percorsi di cura e benessere dedicati alla salute e alla morbidezza del capello.</p>
+          </div>
+          <div class="service-row">
+            <h3>Consulenza Immagine</h3>
+            <p>Incontro preliminare in salone per individuare il look più adatto al tuo stile e alle tue esigenze.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="wa-strip">
+          <div>
+            <h2>Un unico numero WhatsApp per prenotare</h2>
+            <p>Scrivici su WhatsApp al +39 379 383 4033 indicando la sede preferita (Casapulla o Casoria) e il servizio desiderato.</p>
+          </div>
+          <a class="btn btn-dark" href="https://wa.me/393793834033" target="_blank" rel="noopener">+39 379 383 4033</a>
+        </div>
+      </section>
+
+      <section>
+        <div class="foot-grid">
+          <div class="foot-box">
+            <h4>Sedi</h4>
+            <p>Casapulla (CE) · Via Nazionale Appia 372<br/>Casoria (NA) · Piazza Ludovico 64</p>
+          </div>
+          <div class="foot-box">
+            <h4>Orari</h4>
+            <p>Orari di apertura da confermare su WhatsApp.</p>
+          </div>
+          <div class="foot-box">
+            <h4>Contatti</h4>
+            <p><a href="https://wa.me/393793834033" target="_blank" rel="noopener">WhatsApp: +39 379 383 4033</a><br/>
+            <a href="https://www.instagram.com/venere_parrucchieri/" target="_blank" rel="noopener">Instagram: @venere_parrucchieri</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Venere Parrucchieri · Casapulla &amp; Casoria</span>
+      <span>Pagina dimostrativa · Dati e orari da confermare</span>
+    </footer>
+  </div>
+</body>
+</html>
