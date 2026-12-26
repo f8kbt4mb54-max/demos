@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Stefi Beauty — Bologna</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FBF8F6;
+      --blush: #EFE2DC;
+      --surface: #FFFFFF;
+      --plum: #2E2226;
+      --muted: #6E5D62;
+      --bronze: #9E7668;
+      --line: #E8DCD6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Manrope', sans-serif;
+      background: var(--bg);
+      color: var(--plum);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; padding: 0 20px; }
+    header {
+      padding: 22px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid var(--line);
+    }
+    .brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--plum);
+      letter-spacing: 0.02em;
+    }
+    .brand span { font-style: italic; color: var(--bronze); font-weight: 500; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: all 0.15s ease;
+    }
+    .btn-plum { background: var(--plum); color: #fff; }
+    .btn-plum:hover { background: #46343A; }
+    .btn-soft { background: var(--blush); color: var(--plum); }
+    .btn-soft:hover { background: #E3CFC6; }
+    .hero {
+      padding: 56px 0 44px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 36px;
+      align-items: center;
+    }
+    .pill {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--bronze);
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      line-height: 1.1;
+      font-weight: 500;
+      margin-bottom: 18px;
+    }
+    h1 em { font-style: italic; color: var(--bronze); }
+    .hero p { color: var(--muted); max-width: 500px; margin-bottom: 28px; }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .visual {
+      background: linear-gradient(155deg, #F3E7E1 0%, #FAF5F2 100%);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 36px 28px;
+      text-align: center;
+    }
+    .visual-caption {
+      margin-top: 18px;
+      font-family: 'Playfair Display', serif;
+      font-style: italic;
+      font-size: 1.15rem;
+      color: var(--plum);
+    }
+    .visual-sub { font-size: 0.84rem; color: var(--muted); margin-top: 6px; }
+    section { padding: 40px 0; }
+    .sec-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 500;
+      margin-bottom: 6px;
+    }
+    .sec-sub { font-size: 0.9rem; color: var(--muted); margin-bottom: 26px; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 26px;
+    }
+    .card-k {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--bronze);
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: block;
+    }
+    .card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.35rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+    .card p { font-size: 0.93rem; color: var(--muted); }
+    .steps {
+      background: var(--blush);
+      border-radius: 24px;
+      padding: 36px 28px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+    .step-n {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.7rem;
+      color: var(--bronze);
+      margin-bottom: 6px;
+    }
+    .step h4 { font-size: 1rem; margin-bottom: 6px; }
+    .step p { font-size: 0.88rem; color: var(--muted); }
+    .info-bar {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-top: 12px;
+    }
+    .info-item {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+    }
+    .info-item span {
+      display: block;
+      font-size: 0.73rem;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+      color: var(--bronze);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .info-item a { color: var(--plum); text-decoration: none; }
+    footer {
+      margin-top: 32px;
+      border-top: 1px solid var(--line);
+      padding: 26px 0 40px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    @media (max-width: 780px) {
+      .hero, .cards, .steps, .info-bar { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">Stefi <span>Beauty</span></a>
+      <a class="btn btn-plum" href="https://wa.me/393520235351" target="_blank" rel="noopener">Prenota su WhatsApp</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <span class="pill">Bologna · Studio Ciglia, Sopracciglia &amp; Viso</span>
+          <h1>Valorizza il tuo sguardo con <em>naturalezza</em>.</h1>
+          <p>Trattamenti dedicati a ciglia, sopracciglia e cura del viso a Bologna. Ogni seduta è personalizzata e prenotabile direttamente su WhatsApp.</p>
+          <div class="actions">
+            <a class="btn btn-plum" href="https://wa.me/393520235351" target="_blank" rel="noopener">Prenota appuntamento</a>
+            <a class="btn btn-soft" href="https://www.instagram.com/stefibeauty.bologna/" target="_blank" rel="noopener">@stefibeauty.bologna</a>
+          </div>
+        </div>
+        <div class="visual">
+          <svg width="140" height="96" viewBox="0 0 140 96" fill="none" aria-hidden="true">
+            <path d="M16 52C32 28 54 18 70 18C86 18 108 28 124 52" stroke="#2E2226" stroke-width="2" stroke-linecap="round"/>
+            <path d="M26 56C40 42 54 36 70 36C86 36 100 42 114 56" stroke="#9E7668" stroke-width="2" stroke-linecap="round"/>
+            <path d="M40 44L34 32M54 38L51 24M70 36V20M86 38L89 24M100 44L106 32" stroke="#2E2226" stroke-width="1.8" stroke-linecap="round"/>
+            <circle cx="70" cy="64" r="10" stroke="#9E7668" stroke-width="1.8"/>
+            <circle cx="70" cy="64" r="3" fill="#2E2226"/>
+          </svg>
+          <div class="visual-caption">Un ciglio alla volta, cura su misura.</div>
+          <div class="visual-sub">Solo su appuntamento · WhatsApp +39 352 023 5351</div>
+        </div>
+      </section>
+
+      <section>
+        <h2 class="sec-title">Trattamenti</h2>
+        <p class="sec-sub">Servizi indicativi · Informazioni e disponibilità su richiesta via WhatsApp</p>
+        <div class="cards">
+          <article class="card">
+            <span class="card-k">Ciglia</span>
+            <h3>Extension Ciglia One to One</h3>
+            <p>Applicazione personalizzata per uno sguardo definito, ordinato ed elegante dal risultato naturale.</p>
+          </article>
+          <article class="card">
+            <span class="card-k">Ciglia</span>
+            <h3>Laminazione Ciglia</h3>
+            <p>Trattamento dedicato a incurvare e valorizzare le ciglia naturali senza bisogno di trucco quotidiano.</p>
+          </article>
+          <article class="card">
+            <span class="card-k">Sopracciglia</span>
+            <h3>Laminazione Sopracciglia</h3>
+            <p>Sopracciglia più ordinate, armoniose e definite secondo la forma del tuo viso.</p>
+          </article>
+          <article class="card">
+            <span class="card-k">Viso</span>
+            <h3>Pulizia Viso Profonda</h3>
+            <p>Rituale completo pensato per purificare la pelle e restituire freschezza e luminosità.</p>
+          </article>
+        </div>
+      </section>
+
+      <section>
+        <div class="steps">
+          <div class="step">
+            <div class="step-n">01</div>
+            <h4>Scrivi su WhatsApp</h4>
+            <p>Indica il trattamento desiderato e i giorni in cui preferisci venire.</p>
+          </div>
+          <div class="step">
+            <div class="step-n">02</div>
+            <h4>Conferma l'orario</h4>
+            <p>Concordiamo insieme la fascia oraria disponibile più comoda per te.</p>
+          </div>
+          <div class="step">
+            <div class="step-n">03</div>
+            <h4>Consulenza in studio</h4>
+            <p>Valutiamo il risultato più adatto alle tue ciglia, sopracciglia o pelle.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="info-bar">
+          <div class="info-item">
+            <span>Città</span>
+            <p>Bologna (BO) · Indirizzo comunicato alla prenotazione</p>
+          </div>
+          <div class="info-item">
+            <span>Orari</span>
+            <p>Orari da confermare su WhatsApp · Su appuntamento</p>
+          </div>
+          <div class="info-item">
+            <span>Contatti</span>
+            <p><a href="https://wa.me/393520235351" target="_blank" rel="noopener">WhatsApp: +39 352 023 5351</a><br/>
+            <a href="https://www.instagram.com/stefibeauty.bologna/" target="_blank" rel="noopener">Instagram: @stefibeauty.bologna</a></p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>Stefi Beauty · Bologna</span>
+      <span>Pagina dimostrativa · Dati e orari da confermare</span>
+    </footer>
+  </div>
+</body>
+</html>
