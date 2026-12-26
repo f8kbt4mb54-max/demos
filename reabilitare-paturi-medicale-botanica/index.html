@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Paturi Medicale &amp; Echipamente Reabilitare Botanica — Chișinău</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700&family=Source+Serif+4:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F4F8F9;
+      --card: #FFFFFF;
+      --teal: #0F6A73;
+      --teal-dark: #0A4E55;
+      --mint: #E3F2F3;
+      --ink: #1E2E35;
+      --muted: #52656E;
+      --border: #D5E4E7;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: 'Nunito Sans', sans-serif; background: var(--bg); color: var(--ink); line-height: 1.65; }
+    header { background: #fff; border-bottom: 1px solid var(--border); }
+    .nav-wrap { max-width: 1080px; margin: 0 auto; padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-family: 'Source Serif 4', serif; font-size: 1.3rem; font-weight: 700; color: var(--teal-dark); }
+    .nav-wa { background: var(--teal); color: #fff; text-decoration: none; padding: 10px 18px; border-radius: 8px; font-weight: 700; font-size: 0.92rem; transition: background 0.2s; }
+    .nav-wa:hover { background: var(--teal-dark); }
+    .hero { max-width: 1080px; margin: 0 auto; padding: 56px 24px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 36px; align-items: center; }
+    .loc-chip { display: inline-flex; align-items: center; gap: 8px; background: var(--mint); color: var(--teal-dark); font-weight: 700; font-size: 0.84rem; padding: 6px 14px; border-radius: 999px; margin-bottom: 16px; }
+    h1 { font-family: 'Source Serif 4', serif; font-size: clamp(2.1rem, 4.2vw, 3.1rem); line-height: 1.15; color: var(--ink); margin-bottom: 16px; }
+    .hero p { color: var(--muted); font-size: 1.04rem; margin-bottom: 26px; max-width: 560px; }
+    .btn-care { display: inline-flex; align-items: center; gap: 10px; background: var(--teal); color: #fff; text-decoration: none; padding: 14px 24px; border-radius: 10px; font-weight: 700; transition: background 0.2s; }
+    .btn-care:hover { background: var(--teal-dark); }
+    .care-panel { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 28px; box-shadow: 0 8px 24px rgba(15,106,115,0.06); }
+    .care-panel h2 { font-family: 'Source Serif 4', serif; font-size: 1.35rem; color: var(--teal-dark); margin-bottom: 12px; }
+    .care-panel p { color: var(--muted); font-size: 0.94rem; margin-bottom: 14px; }
+    .care-meta { display: grid; gap: 8px; font-size: 0.92rem; color: var(--ink); border-top: 1px solid var(--border); padding-top: 14px; }
+    section { max-width: 1080px; margin: 0 auto; padding: 48px 24px; }
+    .sec-title { font-family: 'Source Serif 4', serif; font-size: 1.95rem; margin-bottom: 8px; color: var(--ink); }
+    .sec-sub { color: var(--muted); margin-bottom: 28px; }
+    .equip-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; }
+    .equip-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 26px; }
+    .equip-card h3 { font-family: 'Source Serif 4', serif; font-size: 1.35rem; color: var(--teal-dark); margin-bottom: 12px; }
+    .equip-list { list-style: none; display: grid; gap: 9px; color: var(--muted); font-size: 0.96rem; }
+    .equip-list li { padding-left: 18px; position: relative; }
+    .equip-list li::before { content: "•"; color: var(--teal); font-weight: 900; position: absolute; left: 0; }
+    .address-band { background: var(--teal-dark); color: #fff; border-radius: 16px; padding: 36px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 24px; }
+    .address-band h2 { font-family: 'Source Serif 4', serif; font-size: 1.8rem; margin-bottom: 8px; }
+    .address-details { color: #D4ECEE; font-size: 0.95rem; display: grid; gap: 4px; }
+    .btn-white { background: #fff; color: var(--teal-dark); text-decoration: none; padding: 14px 24px; border-radius: 10px; font-weight: 700; }
+    footer { max-width: 1080px; margin: 0 auto; padding: 26px 24px 44px; color: var(--muted); font-size: 0.85rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; border-top: 1px solid var(--border); }
+    @media (max-width: 800px) {
+      .hero, .equip-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <div class="brand">
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <rect x="2" y="2" width="24" height="24" rx="6" fill="#E3F2F3" stroke="#0F6A73" stroke-width="2"/>
+          <path d="M14 8V20M8 14H20" stroke="#0F6A73" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+        Reabilitare &amp; Paturi Medicale Botanica
+      </div>
+      <a class="nav-wa" href="https://wa.me/37379515219" target="_blank" rel="noopener">WhatsApp +373 79 515 219</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="loc-chip">Chișinău · sect. Botanica · str. N. Zelinski 7</div>
+        <h1>Închiriere și vânzare paturi medicale funcționale și echipamente de reabilitare</h1>
+        <p>Oferim suport familiilor care îngrijesc persoane imobilizate sau aflate în recuperare: paturi medicale mecanice și electrice, accesorii de îngrijire la domiciliu, cu opțiune de livrare și consultații foto/video pe WhatsApp.</p>
+        <a class="btn-care" href="https://wa.me/37379515219" target="_blank" rel="noopener">Cere consultație foto/video pe WhatsApp</a>
+      </div>
+      <div class="care-panel">
+        <h2>Consultație rapidă pe WhatsApp</h2>
+        <p>Puteți solicita fotografii și scurte prezentări video cu modelele disponibile în stoc, pentru a alege soluția potrivită înainte de vizită sau livrare.</p>
+        <div class="care-meta">
+          <div><strong>Adresă:</strong> Chișinău, Botanica, str. Zelinski 7 (colț Sarmizegetusa)</div>
+          <div><strong>WhatsApp / Viber:</strong> +373 79 515 219</div>
+          <div><strong>Program:</strong> de confirmat pe WhatsApp</div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 12px;">
+      <h2 class="sec-title">Echipamente disponibile pentru vânzare și chirie</h2>
+      <p class="sec-sub">Soluții practice pentru îngrijire la domiciliu și recuperare, disponibile în Chișinău.</p>
+      <div class="equip-grid">
+        <div class="equip-card">
+          <h3>Paturi medicale funcționale</h3>
+          <ul class="equip-list">
+            <li>Paturi medicale mecanice pentru persoane imobilizate</li>
+            <li>Paturi medicale electrice funcționale</li>
+            <li>Opțiuni de vânzare sau închiriere lunară</li>
+            <li>Posibilitate de livrare în Chișinău</li>
+          </ul>
+        </div>
+        <div class="equip-card">
+          <h3>Accesorii de îngrijire și mobilitate</h3>
+          <ul class="equip-list">
+            <li>Scaune-toaletă reglabile pe înălțime, cu șezut moale (pe roți sau pe picioare)</li>
+            <li>Premergătoare pentru recuperare și sprijin la mers</li>
+            <li>Fotolii rulante pentru persoane cu mobilitate redusă</li>
+            <li>Recipiente sanitare și accesorii complementare</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 12px;">
+      <div class="address-band">
+        <div>
+          <h2>Verificați disponibilitatea în stoc</h2>
+          <div class="address-details">
+            <span>Punct de ridicare: Chișinău, sect. Botanica, str. Zelinski 7 (colț Sarmizegetusa)</span>
+            <span>WhatsApp / Viber (foto &amp; video consultații): +373 79 515 219</span>
+            <span>Program: de confirmat pe WhatsApp</span>
+          </div>
+        </div>
+        <a class="btn-white" href="https://wa.me/37379515219" target="_blank" rel="noopener">Scrie pe WhatsApp</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Reabilitare &amp; Paturi Medicale Botanica — Prezentare demonstrativă</span>
+    <span>Chișinău · +373 79 515 219</span>
+  </footer>
+</body>
+</html>
