@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>KS Luxury Garage — Bespoke Automotive Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0B0D10;
+      --panel: #13171F;
+      --panel-2: #191F2A;
+      --ink: #F1F5F9;
+      --muted: #94A3B8;
+      --cyan: #4FD1C5;
+      --gold: #D4AF37;
+      --line: rgba(255, 255, 255, 0.09);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+      background-image: radial-gradient(circle at 82% 14%, rgba(79, 209, 197, 0.12), transparent 36%),
+                        radial-gradient(circle at 12% 72%, rgba(212, 175, 55, 0.07), transparent 40%);
+    }
+    .wrap { max-width: 1100px; margin: 0 auto; padding: 0 22px; }
+    header {
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .brand-mark {
+      font-family: 'Syne', sans-serif;
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .brand-sub {
+      display: block;
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--cyan);
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 13px 24px;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.88rem;
+      text-decoration: none;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn-cyan { background: var(--cyan); color: #071316; }
+    .btn-cyan:hover { transform: translateY(-1px); opacity: 0.92; }
+    .btn-line { border: 1px solid var(--line); color: var(--ink); background: var(--panel); }
+    .btn-line:hover { border-color: var(--gold); color: var(--gold); }
+    .hero {
+      padding: 68px 0 56px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 44px;
+      align-items: center;
+    }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.74rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      padding: 6px 12px;
+      border-radius: 4px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(2.3rem, 5.2vw, 3.8rem);
+      line-height: 1.04;
+      letter-spacing: -0.02em;
+      margin-bottom: 20px;
+    }
+    h1 span { color: var(--cyan); }
+    .hero p { color: var(--muted); font-size: 1.02rem; max-width: 520px; margin-bottom: 30px; }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; }
+    .atelier-box {
+      background: linear-gradient(145deg, var(--panel) 0%, #0E1117 100%);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 34px 28px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .atelier-box::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-top: 2px solid var(--cyan);
+      pointer-events: none;
+    }
+    .atelier-box h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.25rem;
+      margin: 18px 0 6px;
+    }
+    .atelier-box p { font-size: 0.88rem; color: var(--muted); }
+    .specs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 16px 0 56px;
+    }
+    .spec {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 24px 20px;
+    }
+    .spec-idx {
+      font-family: 'Syne', sans-serif;
+      font-size: 0.8rem;
+      color: var(--cyan);
+      letter-spacing: 0.14em;
+      margin-bottom: 12px;
+      display: block;
+    }
+    .spec h3 {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.12rem;
+      margin-bottom: 8px;
+    }
+    .spec p { font-size: 0.88rem; color: var(--muted); }
+    .sec-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+    .sec-head h2 {
+      font-family: 'Syne', sans-serif;
+      font-size: clamp(1.5rem, 3vw, 2rem);
+    }
+    .sec-head span { font-size: 0.82rem; color: var(--muted); }
+    .cta-panel {
+      background: var(--panel-2);
+      border: 1px solid rgba(79, 209, 197, 0.28);
+      border-radius: 16px;
+      padding: 36px 32px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+    .cta-panel h2 { font-family: 'Syne', sans-serif; font-size: 1.6rem; margin-bottom: 6px; }
+    .cta-panel p { color: var(--muted); max-width: 540px; }
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      padding-bottom: 48px;
+    }
+    .meta-card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .meta-card h4 {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+    .meta-card p, .meta-card a { color: var(--ink); font-size: 0.92rem; text-decoration: none; }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 26px 0 40px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    @media (max-width: 860px) {
+      .hero, .specs, .meta-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="#">
+        <svg width="38" height="38" viewBox="0 0 38 38" fill="none" aria-hidden="true">
+          <rect width="38" height="38" rx="8" fill="#13171F" stroke="#4FD1C5" stroke-width="1.5"/>
+          <circle cx="19" cy="19" r="10" stroke="#F1F5F9" stroke-width="2"/>
+          <circle cx="19" cy="19" r="3" fill="#4FD1C5"/>
+          <path d="M19 9V16M10.5 23.5L16.5 20.5M27.5 23.5L21.5 20.5" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <div>
+          <span class="brand-mark">KS Luxury Garage</span>
+          <span class="brand-sub">Bespoke Automotive Atelier</span>
+        </div>
+      </a>
+      <a class="btn btn-cyan" href="https://wa.me/393343602246" target="_blank" rel="noopener">WhatsApp</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <span class="tag">Artigianalità Automobilistica Su Misura</span>
+          <h1>L'arte della <span>trasformazione</span> su misura.</h1>
+          <p>Personalizzazione automobilistica, volanti esclusivi in carbonio e ripristino carrozzeria. Raccontaci il tuo progetto direttamente su WhatsApp.</p>
+          <div class="hero-cta">
+            <a class="btn btn-cyan" href="https://wa.me/393343602246" target="_blank" rel="noopener">Richiedi consulenza WhatsApp</a>
+            <a class="btn btn-line" href="https://www.instagram.com/ks.luxurygarage/" target="_blank" rel="noopener">@ks.luxurygarage</a>
+          </div>
+        </div>
+        <div class="atelier-box">
+          <svg width="132" height="132" viewBox="0 0 132 132" fill="none" aria-hidden="true">
+            <circle cx="66" cy="66" r="54" stroke="#263042" stroke-width="10"/>
+            <circle cx="66" cy="66" r="54" stroke="#4FD1C5" stroke-width="2" stroke-dasharray="16 12"/>
+            <circle cx="66" cy="66" r="15" fill="#13171F" stroke="#D4AF37" stroke-width="2.5"/>
+            <path d="M22 66H51M81 66H110M66 81V114" stroke="#F1F5F9" stroke-width="4" stroke-linecap="round"/>
+            <rect x="61" y="10" width="10" height="8" rx="2" fill="#4FD1C5"/>
+          </svg>
+          <h2>Progetti Bespoke</h2>
+          <p>Carbonio forgiato, dettagli su misura e lavorazioni dedicate su appuntamento.</p>
+        </div>
+      </section>
+
+      <div class="sec-head">
+        <h2>Ambiti di intervento</h2>
+        <span>Servizi indicativi · Preventivi su richiesta via WhatsApp</span>
+      </div>
+      <section class="specs">
+        <article class="spec">
+          <span class="spec-idx">01 / BESPOKE</span>
+          <h3>Volanti Su Misura</h3>
+          <p>Realizzazione di volanti personalizzati in carbonio forgiato, finiture dedicate e ricami su richiesta.</p>
+        </article>
+        <article class="spec">
+          <span class="spec-idx">02 / BODY</span>
+          <h3>Ripristino Carrozzeria</h3>
+          <p>Interventi curati di ripristino e finitura esterna per valorizzare le linee della vettura.</p>
+        </article>
+        <article class="spec">
+          <span class="spec-idx">03 / CUSTOM</span>
+          <h3>Personalizzazione Auto</h3>
+          <p>Soluzioni estetiche dedicate a vetture sportive e di gamma alta, progettate intorno alle richieste del cliente.</p>
+        </article>
+        <article class="spec">
+          <span class="spec-idx">04 / DIRECT</span>
+          <h3>Consulenza Diretta</h3>
+          <p>Confronto diretto su WhatsApp con foto del veicolo per definire materiali, tempi e fattibilità.</p>
+        </article>
+      </section>
+
+      <section class="cta-panel">
+        <div>
+          <h2>Hai un progetto in mente per la tua auto?</h2>
+          <p>Scrivici su WhatsApp indicando modello e lavorazione desiderata: ti rispondiamo direttamente per valutare il progetto.</p>
+        </div>
+        <a class="btn btn-cyan" href="https://wa.me/393343602246" target="_blank" rel="noopener">+39 334 360 2246</a>
+      </section>
+
+      <section class="meta-grid">
+        <div class="meta-card">
+          <h4>Ricevimento</h4>
+          <p>Su appuntamento · Dettagli sede comunicati su WhatsApp</p>
+        </div>
+        <div class="meta-card">
+          <h4>Orari</h4>
+          <p>Orari da confermare su WhatsApp</p>
+        </div>
+        <div class="meta-card">
+          <h4>Contatti</h4>
+          <p><a href="https://wa.me/393343602246" target="_blank" rel="noopener">WhatsApp: +39 334 360 2246</a><br/>
+          <a href="https://www.instagram.com/ks.luxurygarage/" target="_blank" rel="noopener">Instagram: @ks.luxurygarage</a></p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>KS Luxury Garage · Bespoke Automotive Atelier</span>
+      <span>Pagina dimostrativa · Dati e orari da confermare</span>
+    </footer>
+  </div>
+</body>
+</html>
