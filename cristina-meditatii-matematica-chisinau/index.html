@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Cristina — Meditații Individuale la Matematică (Chișinău, Online)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper: #FBF8F1;
+      --forest: #1E3A2F;
+      --forest-soft: #2A4F40;
+      --terra: #C85A32;
+      --ink: #1F2421;
+      --muted: #56605A;
+      --grid: #E8E1D0;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--paper);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .graph-hero {
+      background-image:
+        linear-gradient(to right, rgba(30,58,47,0.06) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(30,58,47,0.06) 1px, transparent 1px);
+      background-size: 32px 32px;
+      border-bottom: 1px solid var(--grid);
+    }
+    header { max-width: 1040px; margin: 0 auto; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; }
+    .logo { font-family: 'Fraunces', serif; font-size: 1.35rem; font-weight: 700; color: var(--forest); display: flex; align-items: center; gap: 10px; }
+    .pill-link { color: var(--forest); text-decoration: none; font-weight: 600; font-size: 0.92rem; border: 1.5px solid var(--forest); padding: 8px 16px; border-radius: 999px; transition: all 0.2s; }
+    .pill-link:hover { background: var(--forest); color: #fff; }
+    .hero-inner { max-width: 1040px; margin: 0 auto; padding: 48px 24px 72px; display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 40px; align-items: center; }
+    .eyebrow { color: var(--terra); font-weight: 700; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 14px; }
+    h1 { font-family: 'Fraunces', serif; font-size: clamp(2.2rem, 4.6vw, 3.4rem); line-height: 1.12; color: var(--forest); margin-bottom: 18px; }
+    h1 em { font-style: italic; color: var(--terra); }
+    .subtitle { color: var(--muted); font-size: 1.05rem; margin-bottom: 28px; max-width: 540px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn-primary { background: var(--forest); color: #fff; text-decoration: none; padding: 14px 24px; border-radius: 10px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; transition: background 0.2s; }
+    .btn-primary:hover { background: var(--forest-soft); }
+    .btn-secondary { color: var(--forest); text-decoration: none; padding: 14px 20px; border-radius: 10px; font-weight: 600; background: #EFE9DA; }
+    .board-card { background: var(--forest); color: #F5F1E6; padding: 28px; border-radius: 16px; position: relative; box-shadow: 0 14px 36px rgba(30,58,47,0.14); }
+    .board-card h2 { font-family: 'Fraunces', serif; font-size: 1.35rem; margin-bottom: 14px; color: #F6D8B8; }
+    .board-list { list-style: none; display: grid; gap: 10px; font-size: 0.95rem; }
+    .board-list li { display: flex; gap: 10px; align-items: flex-start; }
+    .board-list span { color: #F09D78; font-weight: 700; }
+    section { max-width: 1040px; margin: 0 auto; padding: 64px 24px; }
+    .section-title { font-family: 'Fraunces', serif; font-size: 2rem; color: var(--forest); margin-bottom: 10px; }
+    .section-desc { color: var(--muted); max-width: 620px; margin-bottom: 34px; }
+    .cards-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .card { background: #fff; border: 1px solid var(--grid); border-radius: 14px; padding: 26px; }
+    .card-badge { display: inline-block; background: #F5EAE4; color: var(--terra); font-weight: 700; font-size: 0.8rem; padding: 4px 10px; border-radius: 6px; margin-bottom: 12px; }
+    .card h3 { font-family: 'Fraunces', serif; font-size: 1.25rem; color: var(--forest); margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 0.94rem; }
+    .note-box { background: #F3ECE0; border-left: 4px solid var(--terra); padding: 28px; border-radius: 0 14px 14px 0; display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 24px; align-items: center; }
+    .note-box h2 { font-family: 'Fraunces', serif; font-size: 1.65rem; color: var(--forest); margin-bottom: 10px; }
+    .note-box p { color: var(--muted); font-size: 0.96rem; }
+    .contact-card { background: #fff; border: 1px solid var(--grid); border-radius: 12px; padding: 20px; display: grid; gap: 10px; font-size: 0.92rem; }
+    .contact-card strong { color: var(--forest); }
+    footer { max-width: 1040px; margin: 0 auto; padding: 28px 24px 44px; border-top: 1px solid var(--grid); color: var(--muted); font-size: 0.86rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+    @media (max-width: 800px) {
+      .hero-inner, .cards-4, .note-box { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="graph-hero">
+    <header>
+      <div class="logo">
+        <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
+          <circle cx="13" cy="13" r="11" stroke="#1E3A2F" stroke-width="2"/>
+          <path d="M7 18C10 10 16 10 19 18" stroke="#C85A32" stroke-width="2" stroke-linecap="round"/>
+          <circle cx="13" cy="9" r="2" fill="#1E3A2F"/>
+        </svg>
+        Cristina · Matematică
+      </div>
+      <a class="pill-link" href="https://wa.me/37367693474" target="_blank" rel="noopener">Înscriere WhatsApp</a>
+    </header>
+
+    <div class="hero-inner">
+      <div>
+        <div class="eyebrow">Chișinău · Meditații Online · Clasele 4–9</div>
+        <h1>Matematica explicată <em>clar</em>, pentru ca elevul să gândească singur</h1>
+        <p class="subtitle">Bună ziua! Sunt Cristina, profesor particular de matematică. Lucrăm individual și sistematic pentru înțelegerea reală a materiei, recuperarea lacunelor și dezvoltarea autonomiei la teme și evaluări.</p>
+        <div class="cta-row">
+          <a class="btn-primary" href="https://wa.me/37367693474" target="_blank" rel="noopener">Scrie pe WhatsApp</a>
+          <a class="btn-secondary" href="https://t.me/krysmath" target="_blank" rel="noopener">Telegram @krysmath</a>
+        </div>
+      </div>
+      <div class="board-card">
+        <h2>Formatul ședințelor</h2>
+        <ul class="board-list">
+          <li><span>1:1</span> Format individual — toată atenția este dedicată unui singur elev.</li>
+          <li><span>50′</span> Ședințe online structurate clar, în ritmul copilului.</li>
+          <li><span>30′</span> Oră-diagnostic inițială pentru evaluarea nivelului actual.</li>
+          <li><span>⏱</span> Program: de confirmat pe WhatsApp.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <section>
+      <h2 class="section-title">Cum se desfășoară orele</h2>
+      <p class="section-desc">Fiecare lecție este construită pas cu pas, astfel încât elevul să nu memoreze mecanic, ci să poată aplica singur metodele învățate.</p>
+      <div class="cards-4">
+        <div class="card">
+          <div class="card-badge">Pasul 01</div>
+          <h3>Explicații într-un limbaj accesibil</h3>
+          <p>Temele dificile sunt descompuse în pași simpli, ușor de urmărit și de reținut pentru elevii din clasele 4–9.</p>
+        </div>
+        <div class="card">
+          <div class="card-badge">Pasul 02</div>
+          <h3>Exersare practică în timpul orei</h3>
+          <p>Lucrăm activ pe exerciții și probleme chiar în ședință, verificând imediat înțelegerea fiecărui concept.</p>
+        </div>
+        <div class="card">
+          <div class="card-badge">Pasul 03</div>
+          <h3>Lucru sistematic pe lacune</h3>
+          <p>Identificăm temele neclare din anii anteriori și le consolidăm metodic, fără presiune inutilă.</p>
+        </div>
+        <div class="card">
+          <div class="card-badge">Pasul 04</div>
+          <h3>Teme pentru autonomie</h3>
+          <p>Sarcini scurte și clare pentru consolidare, astfel încât elevul să capete încredere să rezolve independent.</p>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top: 8px;">
+      <div class="note-box">
+        <div>
+          <h2>Programare oră-diagnostic</h2>
+          <p>Scrieți pe WhatsApp clasa elevului și obiectivele dorite (recuperare, consolidare sau pregătire pentru evaluări), iar noi stabilim împreună ziua și ora potrivită.</p>
+        </div>
+        <div class="contact-card">
+          <div><strong>Locație:</strong> Chișinău (ședințe online)</div>
+          <div><strong>WhatsApp:</strong> +373 67 693 474</div>
+          <div><strong>Telegram:</strong> @krysmath</div>
+          <div><strong>Program:</strong> de confirmat pe WhatsApp</div>
+          <a class="btn-primary" style="justify-content:center; margin-top:6px;" href="https://wa.me/37367693474" target="_blank" rel="noopener">Deschide WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Cristina — Meditații Matematică Chișinău (Prezentare demonstrativă)</span>
+    <span>WhatsApp: +373 67 693 474</span>
+  </footer>
+</body>
+</html>
