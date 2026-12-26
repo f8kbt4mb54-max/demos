@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Delicious Cafè &amp; Chocolate — Bacoli (NA)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cocoa: #241612;
+      --cocoa-soft: #35211B;
+      --cream: #FAF4EC;
+      --card: #FFFFFF;
+      --gold: #C99A5B;
+      --rose: #9E5259;
+      --muted: #6C5A53;
+      --line: #E7DACB;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--cream);
+      color: var(--cocoa);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 1060px; margin: 0 auto; padding: 0 22px; }
+    .topbar {
+      background: var(--cocoa);
+      color: #EADBC8;
+      text-align: center;
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 10px 16px;
+    }
+    header {
+      padding: 26px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    .logo {
+      text-decoration: none;
+      color: var(--cocoa);
+    }
+    .logo-main {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      line-height: 1;
+      display: block;
+    }
+    .logo-sub {
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 700;
+    }
+    .cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--cocoa);
+      color: #FAF4EC;
+      text-decoration: none;
+      padding: 13px 24px;
+      border-radius: 4px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border: 1px solid var(--cocoa);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .cta:hover { background: var(--cocoa-soft); }
+    .cta-gold {
+      background: var(--gold);
+      color: var(--cocoa);
+      border-color: var(--gold);
+      font-weight: 700;
+    }
+    .cta-gold:hover { background: #B88747; color: #fff; }
+    .hero {
+      padding: 64px 0 56px;
+      text-align: center;
+      position: relative;
+    }
+    .emblem {
+      margin: 0 auto 20px;
+      display: block;
+    }
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.5rem, 6vw, 4.1rem);
+      font-weight: 600;
+      line-height: 1.05;
+      max-width: 780px;
+      margin: 0 auto 18px;
+    }
+    .hero h1 em { font-style: italic; color: var(--rose); }
+    .hero p {
+      max-width: 600px;
+      margin: 0 auto 30px;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+    .hero-btns { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    .cta-ghost {
+      background: transparent;
+      color: var(--cocoa);
+      border: 1px solid var(--gold);
+    }
+    .cta-ghost:hover { background: var(--gold); color: var(--cocoa); }
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin: 16px 0 36px;
+      color: var(--gold);
+      font-size: 0.78rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      font-weight: 700;
+    }
+    .divider::before, .divider::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--line);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      margin-bottom: 54px;
+    }
+    .tile {
+      background: var(--card);
+      border: 1px solid var(--line);
+      padding: 28px 24px;
+      position: relative;
+    }
+    .tile::top { content: ""; }
+    .tile-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      color: var(--gold);
+      font-weight: 700;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .tile h3 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.5rem;
+      margin-bottom: 8px;
+    }
+    .tile p { font-size: 0.92rem; color: var(--muted); }
+    .banner {
+      background: var(--cocoa);
+      color: var(--cream);
+      padding: 44px 36px;
+      display: grid;
+      grid-template-columns: 1.3fr auto;
+      gap: 24px;
+      align-items: center;
+      margin-bottom: 54px;
+      border-left: 4px solid var(--gold);
+    }
+    .banner h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.8rem, 3.4vw, 2.4rem);
+      margin-bottom: 8px;
+    }
+    .banner p { color: #D8C7B6; font-size: 0.96rem; }
+    .details {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      padding-bottom: 54px;
+    }
+    .det {
+      border-top: 2px solid var(--gold);
+      padding-top: 16px;
+    }
+    .det h4 {
+      font-size: 0.74rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--rose);
+      margin-bottom: 8px;
+    }
+    .det p, .det a {
+      font-size: 0.94rem;
+      color: var(--cocoa);
+      text-decoration: none;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 26px 0 40px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    @media (max-width: 820px) {
+      .grid, .details, .banner { grid-template-columns: 1fr; }
+      .hdr { flex-direction: column; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">Via Gaetano De Rosa 146/148 · Bacoli (NA)</div>
+  <header>
+    <div class="wrap hdr">
+      <a class="logo" href="#">
+        <span class="logo-main">Delicious Cafè &amp; Chocolate</span>
+        <span class="logo-sub">Sweet &amp; Gift · Bacoli</span>
+      </a>
+      <a class="cta" href="https://wa.me/393669706294" target="_blank" rel="noopener">Info su WhatsApp</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <svg class="emblem" width="68" height="68" viewBox="0 0 68 68" fill="none" aria-hidden="true">
+        <rect x="4" y="4" width="60" height="60" rx="30" stroke="#C99A5B" stroke-width="1.5"/>
+        <path d="M22 36H44V42C44 47.52 39.52 52 34 52H32C26.48 52 22 47.52 22 42V36Z" stroke="#241612" stroke-width="2"/>
+        <path d="M44 38H47C49.2 38 51 39.8 51 42C51 44.2 49.2 46 47 46H44" stroke="#241612" stroke-width="2"/>
+        <path d="M28 28C28 25 30 23 30 20M34 28C34 25 36 23 36 20M40 28C40 25 42 23 42 20" stroke="#C99A5B" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <h1>Caffetteria, <em>Cioccolateria</em> &amp; Idee Regalo a Bacoli</h1>
+      <p>Uno spazio dedicato al gusto e alle occasioni speciali: dal caffè alla cioccolateria, dalle torte su prenotazione alla confetteria, enoteca e bomboniere.</p>
+      <div class="hero-btns">
+        <a class="cta cta-gold" href="https://wa.me/393669706294" target="_blank" rel="noopener">Scrivici su WhatsApp</a>
+        <a class="cta cta-ghost" href="https://www.instagram.com/delicious_cafe_chocolate/" target="_blank" rel="noopener">Profilo Instagram</a>
+      </div>
+    </section>
+
+    <div class="divider">I nostri reparti · Servizi indicativi</div>
+
+    <section class="grid">
+      <article class="tile">
+        <span class="tile-num">01</span>
+        <h3>Caffetteria</h3>
+        <p>Pausa caffè e momenti di relax in negozio, con proposte da gustare sul posto o da asporto.</p>
+      </article>
+      <article class="tile">
+        <span class="tile-num">02</span>
+        <h3>Cioccolateria</h3>
+        <p>Selezione di cioccolato e dolcezze artigianali per ogni stagione e ricorrenza.</p>
+      </article>
+      <article class="tile">
+        <span class="tile-num">03</span>
+        <h3>Torteria</h3>
+        <p>Torte e dolci per feste, compleanni ed eventi: richiedi informazioni e prenotazioni su WhatsApp.</p>
+      </article>
+      <article class="tile">
+        <span class="tile-num">04</span>
+        <h3>Enoteca</h3>
+        <p>Bottiglie e confezioni regalo selezionate per accompagnare cene e momenti speciali.</p>
+      </article>
+      <article class="tile">
+        <span class="tile-num">05</span>
+        <h3>Confetteria &amp; Bomboniere</h3>
+        <p>Confetti e bomboniere curate nei dettagli per cerimonie e ricorrenze di famiglia.</p>
+      </article>
+      <article class="tile">
+        <span class="tile-num">06</span>
+        <h3>Oggettistica &amp; Regalistica</h3>
+        <p>Idee regalo e confezioni personalizzate pronte da donare tutto l'anno.</p>
+      </article>
+    </section>
+
+    <section class="banner">
+      <div>
+        <h2>Richiedi una confezione o una torta su misura</h2>
+        <p>Contattaci direttamente su WhatsApp per disponibilità, ordini e consigli personalizzati sulle nostre proposte in negozio.</p>
+      </div>
+      <a class="cta cta-gold" href="https://wa.me/393669706294" target="_blank" rel="noopener">+39 366 970 6294</a>
+    </section>
+
+    <section class="details">
+      <div class="det">
+        <h4>Dove siamo</h4>
+        <p>Via Gaetano De Rosa 146/148<br/>80070 Bacoli (NA)</p>
+      </div>
+      <div class="det">
+        <h4>Orari</h4>
+        <p>Orari di apertura da confermare su WhatsApp.</p>
+      </div>
+      <div class="det">
+        <h4>Contatti diretti</h4>
+        <p><a href="https://wa.me/393669706294" target="_blank" rel="noopener">WhatsApp: +39 366 970 6294</a><br/>
+        <a href="https://www.instagram.com/delicious_cafe_chocolate/" target="_blank" rel="noopener">Instagram: @delicious_cafe_chocolate</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <span>Delicious Cafè &amp; Chocolate · Bacoli (NA)</span>
+    <span>Pagina dimostrativa · Dati e orari da confermare</span>
+  </footer>
+</body>
+</html>
